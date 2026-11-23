@@ -16144,6 +16144,17 @@
 		)
 		(uuid "f70d4ff9-c64e-49c3-8cf8-7d4421a8fb62")
 	)
+	(hierarchical_label "MOSFET_A"
+		(shape output)
+		(at 248.92 190.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "012b4b6e-931f-4dc0-8084-7920eb141a8f")
+	)
 	(hierarchical_label "FLASH_CLK"
 		(shape output)
 		(at 139.7 124.46 180)
@@ -16799,6 +16810,17 @@
 				(justify left)
 			)
 		)
+	)
+	(hierarchical_label "MOSFET_B"
+		(shape output)
+		(at 248.92 193.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8d6869ea-d0d9-4173-aec2-8aac986ffa54")
 	)
 	(hierarchical_label "CAN_RXD"
 		(shape input)

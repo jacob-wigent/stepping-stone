@@ -6783,7 +6783,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 3.556 4.064 270)
+				(at 3.556 -1.778 90)
 				(length 0.508)
 				(hide yes)
 				(name ""

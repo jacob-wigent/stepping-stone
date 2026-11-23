@@ -6199,6 +6199,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:VBUS"
 			(power global)
 			(pin_numbers
@@ -6515,10 +6630,22 @@
 		(uuid "2deaef05-8730-404b-b3ac-34faf28249d3")
 	)
 	(junction
+		(at 303.53 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2e036688-61a8-43ec-8a7b-1eacd4f1e0be")
+	)
+	(junction
 		(at 373.38 181.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "334b2c77-24b4-4be1-b18d-4e5273d38528")
+	)
+	(junction
+		(at 227.33 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "354b4ee0-7ab0-4fca-990f-b955aac98a30")
 	)
 	(junction
 		(at 406.4 219.71)
@@ -6531,6 +6658,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4ddb3835-19ca-4a35-a89e-132194413740")
+	)
+	(junction
+		(at 292.1 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "50200c49-253c-4b71-85e2-4445dedb827e")
 	)
 	(junction
 		(at 96.52 48.26)
@@ -6590,7 +6723,7 @@
 		(at 401.32 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8a5e6198-edb4-42f3-8cc1-f2dcda98aed9")
+		(uuid "87752ad9-1b1e-4dfa-a54a-d9dd4ac37ee3")
 	)
 	(junction
 		(at 190.5 48.26)
@@ -6753,16 +6886,92 @@
 		(uuid "0db36fb9-e5b2-4c46-9838-92b0e386b996")
 	)
 	(no_connect
+		(at 154.94 142.24)
+		(uuid "2382e733-faf2-4f48-a3f3-02cb3b0ceec5")
+	)
+	(no_connect
+		(at 154.94 83.82)
+		(uuid "2424413a-a879-43bc-9984-937ca2a37cbd")
+	)
+	(no_connect
+		(at 154.94 213.36)
+		(uuid "38f42f8b-e510-4d23-b15b-b0815e544796")
+	)
+	(no_connect
+		(at 154.94 200.66)
+		(uuid "39604141-a856-44a4-8c39-9bdf591d8df9")
+	)
+	(no_connect
+		(at 154.94 137.16)
+		(uuid "40c8d5a9-1949-4dcb-af8d-d148ee229e78")
+	)
+	(no_connect
+		(at 210.82 68.58)
+		(uuid "4851f38d-c470-4a66-b37e-43e3328b78f2")
+	)
+	(no_connect
 		(at 388.62 154.94)
 		(uuid "60bde9b1-10d4-4494-ace4-5f62f7cfd776")
+	)
+	(no_connect
+		(at 210.82 99.06)
+		(uuid "6ca0c438-ac56-4548-a586-32c07a3fd11a")
+	)
+	(no_connect
+		(at 210.82 121.92)
+		(uuid "6f2aa975-df92-43b3-9358-de525cbc19b5")
+	)
+	(no_connect
+		(at 210.82 127)
+		(uuid "729a9c88-167f-4ede-a0d2-09059c6b0a15")
+	)
+	(no_connect
+		(at 210.82 114.3)
+		(uuid "72a73c52-bc6e-472a-8a82-afd1b7c7a7c2")
 	)
 	(no_connect
 		(at 388.62 152.4)
 		(uuid "8460c5db-0a27-4adb-8e1c-a7fb9941c1f4")
 	)
 	(no_connect
+		(at 154.94 68.58)
+		(uuid "9ecdc6a2-5e64-4953-a946-7b083582027d")
+	)
+	(no_connect
+		(at 210.82 172.72)
+		(uuid "b8d2f283-0ded-4538-ade6-ec739dd70fbf")
+	)
+	(no_connect
+		(at 210.82 175.26)
+		(uuid "be81b62b-f39d-4296-8641-d5e3cd34630f")
+	)
+	(no_connect
+		(at 154.94 203.2)
+		(uuid "c8cd5bf1-5feb-4c8c-a9b3-e9e0a2959db1")
+	)
+	(no_connect
 		(at 388.62 142.24)
 		(uuid "d318bca2-3c9f-470e-aee7-00cbebff14b2")
+	)
+	(no_connect
+		(at 154.94 114.3)
+		(uuid "de2b837d-1534-4fe7-b44a-d6409f472b0a")
+	)
+	(no_connect
+		(at 210.82 116.84)
+		(uuid "e40f748e-fdf8-4da2-b596-5351a0b42825")
+	)
+	(no_connect
+		(at 154.94 134.62)
+		(uuid "ec940843-15b9-49da-82f4-d262d0d69b20")
+	)
+	(no_connect
+		(at 210.82 119.38)
+		(uuid "f656b41a-a1f0-4eea-91bf-a3a82c9745e8")
+	)
+	(no_connect
+		(at 154.94 81.28)
+		(uuid "fad808df-3338-4fcb-a65d-6beceb3663ed")
 	)
 	(bus
 		(pts
@@ -6773,6 +6982,16 @@
 			(type default)
 		)
 		(uuid "015edd9f-11ac-4d38-b0bc-d171eb3dbe6d")
+	)
+	(wire
+		(pts
+			(xy 275.59 116.84) (xy 292.1 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01b9a612-d337-48b2-aefd-f2e9a7888664")
 	)
 	(wire
 		(pts
@@ -6966,6 +7185,16 @@
 	)
 	(wire
 		(pts
+			(xy 303.53 115.57) (xy 303.53 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23a9a70a-f3eb-4aad-b8d0-5d92ccc42e93")
+	)
+	(wire
+		(pts
 			(xy 379.73 106.68) (xy 386.08 106.68)
 		)
 		(stroke
@@ -7106,6 +7335,16 @@
 	)
 	(wire
 		(pts
+			(xy 292.1 124.46) (xy 292.1 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30616d19-70f7-4ae1-9796-374a902e46f1")
+	)
+	(wire
+		(pts
 			(xy 71.12 55.88) (xy 71.12 54.61)
 		)
 		(stroke
@@ -7116,7 +7355,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 48.26) (xy 231.14 48.26)
+			(xy 195.58 48.26) (xy 227.33 48.26)
 		)
 		(stroke
 			(width 0)
@@ -8006,6 +8245,16 @@
 	)
 	(wire
 		(pts
+			(xy 292.1 116.84) (xy 303.53 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86b150c1-da10-4531-880d-2229c411dfe5")
+	)
+	(wire
+		(pts
 			(xy 210.82 137.16) (xy 223.52 137.16)
 		)
 		(stroke
@@ -8646,6 +8895,16 @@
 	)
 	(wire
 		(pts
+			(xy 292.1 116.84) (xy 292.1 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c796468b-521e-4f2f-b1bd-32a52a81a209")
+	)
+	(wire
+		(pts
 			(xy 349.25 125.73) (xy 349.25 127)
 		)
 		(stroke
@@ -8693,6 +8952,26 @@
 			(type default)
 		)
 		(uuid "d02ffeac-7d56-4f77-ba51-0c9423de8680")
+	)
+	(wire
+		(pts
+			(xy 303.53 116.84) (xy 303.53 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d080eb00-dc5c-4c97-b201-a3a2194e72e2")
+	)
+	(wire
+		(pts
+			(xy 227.33 48.26) (xy 231.14 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0b3273f-e16f-458d-ad21-7d8000c55b49")
 	)
 	(wire
 		(pts
@@ -16154,6 +16433,16 @@
 		)
 		(uuid "ef167130-54dd-4b49-b91a-4b9a3fb3649f")
 	)
+	(label "VBUS_SENSE"
+		(at 275.59 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f166101a-cd6c-4674-bec5-9697ff2f0ad5")
+	)
 	(label "USER_BTN_2"
 		(at 392.43 181.61 0)
 		(effects
@@ -16222,7 +16511,7 @@
 			)
 		)
 	)
-	(hierarchical_label "LIM6"
+	(hierarchical_label "LIM7"
 		(shape input)
 		(at 139.7 208.28 180)
 		(effects
@@ -16535,7 +16824,7 @@
 			)
 		)
 	)
-	(hierarchical_label "LIM2"
+	(hierarchical_label "LIM3"
 		(shape input)
 		(at 223.52 137.16 0)
 		(effects
@@ -16939,7 +17228,7 @@
 			)
 		)
 	)
-	(hierarchical_label "LIM5"
+	(hierarchical_label "LIM6"
 		(shape input)
 		(at 139.7 205.74 180)
 		(effects
@@ -17068,7 +17357,7 @@
 		)
 		(uuid "b69c4000-145e-4474-8b7a-cf7415de80df")
 	)
-	(hierarchical_label "LIM7"
+	(hierarchical_label "LIM8"
 		(shape input)
 		(at 139.7 210.82 180)
 		(effects
@@ -17196,7 +17485,7 @@
 			)
 		)
 	)
-	(hierarchical_label "LIM4"
+	(hierarchical_label "LIM5"
 		(shape input)
 		(at 223.52 142.24 0)
 		(effects
@@ -17218,7 +17507,7 @@
 		)
 		(uuid "cdc90755-8f08-4b94-b7ef-37d8739fa66b")
 	)
-	(hierarchical_label "LIM0"
+	(hierarchical_label "LIM1"
 		(shape input)
 		(at 223.52 132.08 0)
 		(effects
@@ -17275,7 +17564,7 @@
 			)
 		)
 	)
-	(hierarchical_label "LIM1"
+	(hierarchical_label "LIM2"
 		(shape input)
 		(at 223.52 134.62 0)
 		(effects
@@ -17343,7 +17632,7 @@
 			)
 		)
 	)
-	(hierarchical_label "LIM3"
+	(hierarchical_label "LIM4"
 		(shape input)
 		(at 223.52 139.7 0)
 		(effects
@@ -17469,7 +17758,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00e2868a-5e6a-42be-9f42-94223623a26f")
-		(property "Reference" "C21"
+		(property "Reference" "C22"
 			(at 337.82 120.6562 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17577,7 +17866,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "C21")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -17595,7 +17884,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "05195ef2-e357-4b31-909c-b46845ed025e")
-		(property "Reference" "R7"
+		(property "Reference" "R9"
 			(at 336.55 181.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17701,7 +17990,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "R7")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -17922,7 +18211,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0cc0c949-4447-4ec4-b0d1-22387dfd750c")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR037"
 			(at 405.13 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -17983,7 +18272,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR036")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -18225,7 +18514,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "16ec08d0-a1bd-47f1-9dea-895e4f20deb8")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR051"
 			(at 406.4 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -18286,7 +18575,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR048")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -18303,7 +18592,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "18ce4511-4cd5-414b-be43-546965a95759")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR055"
 			(at 406.4 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -18363,7 +18652,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR052")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -18450,6 +18739,132 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
+		(at 303.53 121.92 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1c7d393f-ef9a-4d85-bdd4-54edbbd08424")
+		(property "Reference" "R5"
+			(at 300.99 120.6499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 300.99 123.1899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 302.514 122.174 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+			(at 303.53 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 303.53 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 303.53 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 303.53 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "RC0603FR-0710KL"
+			(at 303.53 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880"
+			(at 303.53 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eae7a25f-42fd-47b2-b307-fcd850ccf1c5")
+		)
+		(pin "2"
+			(uuid "74993393-41ad-4718-aa64-a8634d16d6ce")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
 		(at 373.38 176.53 0)
 		(unit 1)
 		(body_style 1)
@@ -18460,7 +18875,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1fa8b0be-cc0e-4518-bdf3-993b1e895061")
-		(property "Reference" "R5"
+		(property "Reference" "R7"
 			(at 375.92 175.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18568,7 +18983,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "R5")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -18742,7 +19157,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2b19c28a-7f2d-4fec-a1c2-f7180b4055e8")
-		(property "Reference" "R8"
+		(property "Reference" "R10"
 			(at 393.7 194.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18850,7 +19265,133 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "R8")
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 303.53 111.76 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2f060b86-e3a3-4f2b-827e-22bd973417af")
+		(property "Reference" "R3"
+			(at 300.99 110.4899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 300.99 113.0299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 302.514 112.014 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+			(at 303.53 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 303.53 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 303.53 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 303.53 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "RC0603FR-0710KL"
+			(at 303.53 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880"
+			(at 303.53 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e7a2089f-6353-4582-8d93-0333e3829eaf")
+		)
+		(pin "2"
+			(uuid "648f5b54-4a95-4008-a1a1-0a82c329142e")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -18868,7 +19409,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3401f7d0-ca2d-436e-a4e5-6dcb970e74b6")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR060"
 			(at 373.38 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -18929,7 +19470,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR057")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -19070,7 +19611,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3d0448ef-a44c-4ad0-a602-cbb8a5ed8558")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR062"
 			(at 406.4 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -19131,7 +19672,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR059")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -19505,7 +20046,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4a13a6a9-012c-4fba-a75d-8eeebf79cdf8")
-		(property "Reference" "R3"
+		(property "Reference" "R4"
 			(at 346.71 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19613,7 +20154,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "R3")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -19847,7 +20388,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4eb669b8-b801-41ef-b4af-6faadbb7c1fa")
-		(property "Reference" "R9"
+		(property "Reference" "R11"
 			(at 336.55 191.77 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19953,7 +20494,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "R9")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -20205,7 +20746,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "547d5c91-4fce-44a6-9848-2ea14d3c791b")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR047"
 			(at 391.16 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -20265,7 +20806,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR044")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -20283,7 +20824,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5560495c-a7bd-44dc-af50-e18d68fba03a")
-		(property "Reference" "R6"
+		(property "Reference" "R8"
 			(at 408.94 175.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20391,7 +20932,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "R6")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -20567,7 +21108,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5abd29ab-827f-448d-b345-7ae49a292ea3")
-		(property "Reference" "#PWR054"
+		(property "Reference" "#PWR057"
 			(at 391.16 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -20628,7 +21169,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR054")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -20646,7 +21187,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c0e6b10-f662-455b-b038-6905f2860ef3")
-		(property "Reference" "R4"
+		(property "Reference" "R6"
 			(at 346.71 120.6499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20754,7 +21295,86 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "R4")
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 303.53 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5f7591a7-21f0-4071-98ec-6da2604ef1c8")
+		(property "Reference" "#PWR040"
+			(at 303.53 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 303.53 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 303.53 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 303.53 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 303.53 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8275c911-9edc-4ec5-aa70-9009c2ad07e7")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -21131,7 +21751,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6d1b03b3-20fd-4d75-af58-9ff3b23b9bf1")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR045"
 			(at 406.4 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -21191,7 +21811,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR042")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -21322,7 +21942,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6fa10505-c453-4dad-a1d3-3181e7eca10a")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR059"
 			(at 369.57 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -21383,86 +22003,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR056")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 401.32 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6fc095ef-cf35-4aef-8e3f-d3934fbc9bb1")
-		(property "Reference" "#PWR040"
-			(at 401.32 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 401.32 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 401.32 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 401.32 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 401.32 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "acad7b04-9654-4762-abb3-0eff7a3bcea3")
-		)
-		(instances
-			(project "stepping-stone"
-				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR040")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -21715,7 +22256,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7c718a5f-082c-4057-b656-2159a81713aa")
-		(property "Reference" "#PWR055"
+		(property "Reference" "#PWR058"
 			(at 354.33 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -21776,7 +22317,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR055")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -22643,7 +23184,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8275c4d8-1c62-439b-81e1-600619806aaa")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR042"
 			(at 349.25 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -22704,7 +23245,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR039")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -23828,6 +24369,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 401.32 160.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8bfff6aa-2d27-4d2e-bdb8-251d30b0b71e")
+		(property "Reference" "#PWR043"
+			(at 401.32 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 401.32 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 401.32 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 401.32 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 401.32 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8716d906-9b94-4db0-9bfe-53fd0d9801a8")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 401.32 124.46 0)
 		(unit 1)
@@ -23839,7 +24459,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8f6ec390-8581-422d-b66f-c09f944ee964")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR038"
 			(at 401.32 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -23899,7 +24519,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR037")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -24075,7 +24695,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "91c3c756-9045-4317-953a-25e7bf647c88")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR041"
 			(at 340.36 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -24136,7 +24756,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR038")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -24154,7 +24774,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "978445f1-4247-4507-902a-4211c7779680")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR048"
 			(at 369.57 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -24215,7 +24835,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR045")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -24232,7 +24852,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "983ce483-5a79-48c7-9504-98c4a7f44fe1")
-		(property "Reference" "R13"
+		(property "Reference" "R15"
 			(at 336.55 212.09 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24338,7 +24958,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "R13")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -24356,7 +24976,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "99ad7922-3703-412c-ac49-22219c11b807")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR053"
 			(at 354.33 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -24417,7 +25037,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR050")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -24435,7 +25055,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "99bea009-83d0-4188-93c1-3d86cf7a1a8f")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR050"
 			(at 402.59 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -24496,7 +25116,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR047")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -24514,7 +25134,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9bb68a24-0845-4d79-9fd9-cb28482a50fe")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR063"
 			(at 182.88 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -24575,7 +25195,86 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR060")
+					(reference "#PWR063")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 292.1 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9e1f3c87-da6a-4336-b80f-3d7c79784e2b")
+		(property "Reference" "#PWR039"
+			(at 292.1 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 292.1 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 292.1 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 292.1 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 292.1 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9037509b-c05f-4b06-a264-ae834f2c264c")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -24593,7 +25292,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a15864f1-a744-4804-8f64-7914167f4b66")
-		(property "Reference" "R11"
+		(property "Reference" "R13"
 			(at 375.92 213.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24701,7 +25400,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "R11")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -24890,6 +25589,86 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 227.33 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "adeb8bf6-24f9-4cb3-ad26-1f6ae6a9334e")
+		(property "Reference" "#FLG01"
+			(at 227.33 46.355 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 227.3299 44.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 227.33 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 227.33 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eb100f45-1053-45e6-8d43-063c445c9765")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 64.77 52.07 0)
 		(unit 1)
@@ -25024,7 +25803,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ae97f64b-6313-4bcf-86dc-214e4b3bff53")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR046"
 			(at 354.33 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -25085,7 +25864,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR043")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -25709,7 +26488,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b8bab196-3c7a-43f7-ab1c-9ec1ae6a04be")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR054"
 			(at 373.38 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -25769,7 +26548,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR051")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -25917,7 +26696,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bf679e32-43b9-4d11-8103-af026f0596f4")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR061"
 			(at 402.59 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -25978,7 +26757,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR058")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -26243,7 +27022,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c4362198-ef44-4f4c-b50f-d6cdef2ccfdb")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR044"
 			(at 373.38 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -26303,7 +27082,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR041")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -26444,7 +27223,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c846154e-f5d7-4f0b-b683-502e6fd8be24")
-		(property "Reference" "R10"
+		(property "Reference" "R12"
 			(at 336.55 201.93 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26550,7 +27329,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "R10")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -26932,7 +27711,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d3669c2c-93c6-4844-b1cc-3707c386f3e3")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR052"
 			(at 354.33 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -26993,7 +27772,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR049")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -27133,7 +27912,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d7e7b7ad-9393-4214-bd6d-5d88e258b6c0")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR036"
 			(at 359.41 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -27193,7 +27972,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR035")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -27523,6 +28302,131 @@
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
 					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 292.1 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "df613114-cb68-4a11-b82a-a059a9fbedf1")
+		(property "Reference" "C21"
+			(at 289.56 120.6562 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10nF"
+			(at 289.56 123.1962 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 292.1 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 292.1 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 292.1 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "GCM155R71H103KA55D"
+			(at 292.1 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/murata-electronics/GCM155R71H103KA55D/1641636"
+			(at 292.1 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 292.1 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 292.1 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "463b8552-979d-4289-ae17-c167b2f7983f")
+		)
+		(pin "2"
+			(uuid "4b5d7b00-1034-4a53-a9cf-97f539617619")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -27902,7 +28806,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e8a27724-86aa-400b-94bd-dfd0207bca0d")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR056"
 			(at 387.35 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -27963,7 +28867,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR053")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -28446,7 +29350,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ef214cee-b21a-46c1-be6f-b696b6fbdb85")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR049"
 			(at 373.38 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -28507,7 +29411,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR046")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -28586,6 +29490,83 @@
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
 					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 303.53 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f95b7ff2-0e00-4ff1-b5b0-2175a764e229")
+		(property "Reference" "#PWR035"
+			(at 303.53 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 299.72 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 303.53 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 303.53 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 303.53 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8957b482-0630-43c1-93ef-efd64a6f73b1")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -28716,7 +29697,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fe52e3ec-988b-4fa4-8299-b0feb33962ea")
-		(property "Reference" "R12"
+		(property "Reference" "R14"
 			(at 408.94 213.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28824,7 +29805,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "R12")
+					(reference "R14")
 					(unit 1)
 				)
 			)

@@ -79251,7 +79251,7 @@
 				(justify left top)
 			)
 		)
-		(pin "LIM0" output
+		(pin "LIM1" output
 			(at 88.9 109.22 0)
 			(uuid "69cc0666-573b-47c0-9582-8eccd943e962")
 			(effects
@@ -79261,7 +79261,7 @@
 				(justify right)
 			)
 		)
-		(pin "LIM1" output
+		(pin "LIM2" output
 			(at 88.9 111.76 0)
 			(uuid "51982704-640d-49e3-8f03-7c380177267e")
 			(effects
@@ -79271,7 +79271,7 @@
 				(justify right)
 			)
 		)
-		(pin "LIM2" output
+		(pin "LIM3" output
 			(at 88.9 114.3 0)
 			(uuid "437bba77-d258-49fc-a1db-2bcba54111af")
 			(effects
@@ -79281,7 +79281,7 @@
 				(justify right)
 			)
 		)
-		(pin "LIM3" output
+		(pin "LIM4" output
 			(at 88.9 116.84 0)
 			(uuid "d923b3e1-d56e-47d6-a91a-ad1efa61012d")
 			(effects
@@ -79291,7 +79291,7 @@
 				(justify right)
 			)
 		)
-		(pin "LIM4" output
+		(pin "LIM5" output
 			(at 88.9 119.38 0)
 			(uuid "e9019ff1-a49b-4174-a8aa-cca5e752f668")
 			(effects
@@ -79301,7 +79301,7 @@
 				(justify right)
 			)
 		)
-		(pin "LIM5" output
+		(pin "LIM6" output
 			(at 88.9 121.92 0)
 			(uuid "d77d0541-28c7-44d7-840f-fc55f628b57a")
 			(effects
@@ -79311,7 +79311,7 @@
 				(justify right)
 			)
 		)
-		(pin "LIM6" output
+		(pin "LIM7" output
 			(at 88.9 124.46 0)
 			(uuid "63c2205b-9691-48d0-be1c-9394c83fb96e")
 			(effects
@@ -79321,7 +79321,7 @@
 				(justify right)
 			)
 		)
-		(pin "LIM7" output
+		(pin "LIM8" output
 			(at 88.9 127 0)
 			(uuid "2669627e-97b0-4b9a-92c7-3af4007dff84")
 			(effects
@@ -79791,7 +79791,7 @@
 				(justify right)
 			)
 		)
-		(pin "LIM0" input
+		(pin "LIM1" input
 			(at 114.3 109.22 180)
 			(uuid "26a81e62-406d-4cab-8479-edc0d2cee4dd")
 			(effects
@@ -79801,7 +79801,7 @@
 				(justify left)
 			)
 		)
-		(pin "LIM1" input
+		(pin "LIM2" input
 			(at 114.3 111.76 180)
 			(uuid "6e5a8212-80c7-437e-8e8e-ac0397bda639")
 			(effects
@@ -79811,7 +79811,7 @@
 				(justify left)
 			)
 		)
-		(pin "LIM2" input
+		(pin "LIM3" input
 			(at 114.3 114.3 180)
 			(uuid "fc8583b4-fd29-444c-9ec1-3549cacb4b3b")
 			(effects
@@ -79821,7 +79821,7 @@
 				(justify left)
 			)
 		)
-		(pin "LIM3" input
+		(pin "LIM4" input
 			(at 114.3 116.84 180)
 			(uuid "69521b91-a3a3-4d86-b50d-61d99619ca47")
 			(effects
@@ -79831,7 +79831,7 @@
 				(justify left)
 			)
 		)
-		(pin "LIM4" input
+		(pin "LIM5" input
 			(at 114.3 119.38 180)
 			(uuid "18f7a985-1f31-4792-8290-68e33c00809b")
 			(effects
@@ -79841,7 +79841,7 @@
 				(justify left)
 			)
 		)
-		(pin "LIM5" input
+		(pin "LIM6" input
 			(at 114.3 121.92 180)
 			(uuid "a4f55333-2cbd-48d4-b755-c31e218b1540")
 			(effects
@@ -79851,7 +79851,7 @@
 				(justify left)
 			)
 		)
-		(pin "LIM6" input
+		(pin "LIM7" input
 			(at 114.3 124.46 180)
 			(uuid "f4fbe248-bce7-40fe-b4ae-054c5caa5c15")
 			(effects
@@ -79861,7 +79861,7 @@
 				(justify left)
 			)
 		)
-		(pin "LIM7" input
+		(pin "LIM8" input
 			(at 114.3 127 180)
 			(uuid "ac580741-1c8c-490f-99df-42f33b7fc3dc")
 			(effects

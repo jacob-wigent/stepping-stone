@@ -41,3 +41,7 @@ fp-info-cache
 # Misc
 *.log
 *.raw
+
+# Reviews
+\review
+CLAUDE.md

@@ -16167,7 +16167,7 @@
 			)
 		)
 	)
-	(hierarchical_label "DRV3_DIAG"
+	(hierarchical_label "DRV4_DIAG"
 		(shape input)
 		(at 139.7 177.8 180)
 		(fields_autoplaced yes)
@@ -16202,7 +16202,7 @@
 		)
 		(uuid "07c95c01-757d-46dd-bf16-f115629e65fa")
 	)
-	(hierarchical_label "DRV0_EN"
+	(hierarchical_label "DRV1_EN"
 		(shape output)
 		(at 139.7 104.14 180)
 		(effects
@@ -16237,7 +16237,7 @@
 			)
 		)
 	)
-	(hierarchical_label "DRV1_DIAG"
+	(hierarchical_label "DRV2_DIAG"
 		(shape input)
 		(at 223.52 78.74 0)
 		(fields_autoplaced yes)
@@ -16294,7 +16294,7 @@
 		)
 		(uuid "10acbee3-18f7-4155-bd8f-5d5a0ca92ede")
 	)
-	(hierarchical_label "DRV0_UART"
+	(hierarchical_label "DRV1_UART"
 		(shape bidirectional)
 		(at 223.52 66.04 0)
 		(fields_autoplaced yes)
@@ -16318,7 +16318,7 @@
 			)
 		)
 	)
-	(hierarchical_label "DRV2_DIR"
+	(hierarchical_label "DRV3_DIR"
 		(shape output)
 		(at 139.7 162.56 180)
 		(effects
@@ -16340,7 +16340,7 @@
 		)
 		(uuid "1a24fe50-fd2e-466e-8e1f-f93ca4fc6dde")
 	)
-	(hierarchical_label "DRV0_DIAG"
+	(hierarchical_label "DRV1_DIAG"
 		(shape input)
 		(at 223.52 60.96 0)
 		(fields_autoplaced yes)
@@ -16364,7 +16364,7 @@
 			)
 		)
 	)
-	(hierarchical_label "DRV0_DIR"
+	(hierarchical_label "DRV1_DIR"
 		(shape output)
 		(at 223.52 154.94 0)
 		(effects
@@ -16397,7 +16397,7 @@
 		)
 		(uuid "380a3b98-6e25-4b82-bb80-4fb563a8c5e8")
 	)
-	(hierarchical_label "DRV2_EN"
+	(hierarchical_label "DRV3_EN"
 		(shape output)
 		(at 139.7 160.02 180)
 		(effects
@@ -16432,7 +16432,7 @@
 			)
 		)
 	)
-	(hierarchical_label "DRV1_STEP"
+	(hierarchical_label "DRV2_STEP"
 		(shape output)
 		(at 223.52 73.66 0)
 		(fields_autoplaced yes)
@@ -16456,7 +16456,7 @@
 			)
 		)
 	)
-	(hierarchical_label "DRV3_UART"
+	(hierarchical_label "DRV4_UART"
 		(shape bidirectional)
 		(at 223.52 129.54 0)
 		(fields_autoplaced yes)
@@ -16540,7 +16540,7 @@
 			)
 		)
 	)
-	(hierarchical_label "DRV2_DIAG"
+	(hierarchical_label "DRV3_DIAG"
 		(shape input)
 		(at 139.7 167.64 180)
 		(fields_autoplaced yes)
@@ -16564,7 +16564,7 @@
 			)
 		)
 	)
-	(hierarchical_label "DRV3_STEP"
+	(hierarchical_label "DRV4_STEP"
 		(shape output)
 		(at 139.7 223.52 180)
 		(fields_autoplaced yes)
@@ -16610,7 +16610,7 @@
 		)
 		(uuid "559956a6-ceed-4d7a-8318-25184ce249fc")
 	)
-	(hierarchical_label "DRV0_STEP"
+	(hierarchical_label "DRV1_STEP"
 		(shape output)
 		(at 223.52 71.12 0)
 		(fields_autoplaced yes)
@@ -16658,7 +16658,7 @@
 			)
 		)
 	)
-	(hierarchical_label "DRV3_DIR"
+	(hierarchical_label "DRV4_DIR"
 		(shape output)
 		(at 139.7 175.26 180)
 		(effects
@@ -16669,7 +16669,7 @@
 		)
 		(uuid "64ad6719-940b-45d0-9643-a0e3d43814c9")
 	)
-	(hierarchical_label "DRV3_INDEX"
+	(hierarchical_label "DRV4_INDEX"
 		(shape input)
 		(at 139.7 180.34 180)
 		(fields_autoplaced yes)
@@ -16693,7 +16693,7 @@
 			)
 		)
 	)
-	(hierarchical_label "DRV3_EN"
+	(hierarchical_label "DRV4_EN"
 		(shape output)
 		(at 139.7 172.72 180)
 		(effects
@@ -16752,7 +16752,7 @@
 			)
 		)
 	)
-	(hierarchical_label "DRV0_INDEX"
+	(hierarchical_label "DRV1_INDEX"
 		(shape input)
 		(at 223.52 63.5 0)
 		(fields_autoplaced yes)
@@ -16776,7 +16776,7 @@
 			)
 		)
 	)
-	(hierarchical_label "DRV1_UART"
+	(hierarchical_label "DRV2_UART"
 		(shape bidirectional)
 		(at 223.52 157.48 0)
 		(fields_autoplaced yes)
@@ -16849,7 +16849,7 @@
 			)
 		)
 	)
-	(hierarchical_label "DRV2_INDEX"
+	(hierarchical_label "DRV3_INDEX"
 		(shape input)
 		(at 139.7 165.1 180)
 		(fields_autoplaced yes)
@@ -16873,7 +16873,7 @@
 			)
 		)
 	)
-	(hierarchical_label "DRV2_STEP"
+	(hierarchical_label "DRV3_STEP"
 		(shape output)
 		(at 223.52 109.22 0)
 		(fields_autoplaced yes)
@@ -16954,7 +16954,7 @@
 			)
 		)
 	)
-	(hierarchical_label "DRV1_DIR"
+	(hierarchical_label "DRV2_DIR"
 		(shape output)
 		(at 223.52 104.14 0)
 		(effects
@@ -17106,7 +17106,7 @@
 		)
 		(uuid "c5bb2f1b-3ae6-4317-9158-614686c44d82")
 	)
-	(hierarchical_label "DRV2_UART"
+	(hierarchical_label "DRV3_UART"
 		(shape bidirectional)
 		(at 223.52 177.8 0)
 		(fields_autoplaced yes)
@@ -17255,7 +17255,7 @@
 		)
 		(uuid "e4313f68-e310-4d71-ab28-5614f763a93f")
 	)
-	(hierarchical_label "DRV1_EN"
+	(hierarchical_label "DRV2_EN"
 		(shape output)
 		(at 223.52 106.68 0)
 		(effects
@@ -17277,7 +17277,7 @@
 		)
 		(uuid "f6f7e117-d43a-4200-be9e-90c5d4a9d473")
 	)
-	(hierarchical_label "DRV1_INDEX"
+	(hierarchical_label "DRV2_INDEX"
 		(shape input)
 		(at 223.52 160.02 0)
 		(fields_autoplaced yes)

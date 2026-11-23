@@ -706,19 +706,19 @@
     ],
     [
       "ac651d86-039a-41e0-98dc-6df0515c0885",
-      "Stepper Driver 0"
-    ],
-    [
-      "95124460-587b-413e-96f3-de4378f0b1ce",
       "Stepper Driver 1"
     ],
     [
-      "509ab3d5-28d2-4708-8ccf-fdefd88fdf08",
+      "95124460-587b-413e-96f3-de4378f0b1ce",
       "Stepper Driver 2"
     ],
     [
-      "fbea56a2-7dcc-40ca-b4f2-72792730cd5f",
+      "509ab3d5-28d2-4708-8ccf-fdefd88fdf08",
       "Stepper Driver 3"
+    ],
+    [
+      "fbea56a2-7dcc-40ca-b4f2-72792730cd5f",
+      "Stepper Driver 4"
     ],
     [
       "70521cac-acb9-4bca-9294-3030f0a44335",
@@ -735,6 +735,10 @@
     [
       "573fb06e-2102-4cc0-99aa-3fc63995045d",
       "CAN Bus"
+    ],
+    [
+      "ff4396a7-04c6-4125-b168-7271060ebda6",
+      "MOSFETs"
     ]
   ],
   "text_variables": {},

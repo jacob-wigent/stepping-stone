@@ -5,7 +5,7 @@
 	(uuid "4f3ea45a-ec22-42e6-8e8f-31a94803b27f")
 	(paper "A")
 	(title_block
-		(title "3.3V Buck Converter")
+		(title "Buck Converter")
 		(date "2026-07-27")
 		(rev "A")
 		(company "Jacob Wigent")
@@ -2056,7 +2056,7 @@
 		(uuid "f748640f-f285-4a1b-bd7c-114491a7c7fe")
 	)
 	(image
-		(at 82.55 -19.05)
+		(at 82.55 -30.48)
 		(uuid "47a85500-ec41-46a5-9bb8-1a2cf4b3ff36")
 		(data "iVBORw0KGgoAAAANSUhEUgAABVAAAAJXCAYAAAB13H9+AAAABHNCSVQICAgIfAhkiAAAIABJREFU"
 			"eJzs3Xl4VOXd//HPmezJZIEQMAESQCQY2TQBCS4kPKigBNTiQtWAWsUC0ip9BPvTqvjYGpVqUbRa"
@@ -2840,7 +2840,7 @@
 		)
 	)
 	(image
-		(at -6.35 -6.35)
+		(at -8.89 -21.59)
 		(uuid "f03808af-b3c0-49a0-8e8e-8aa7694a7715")
 		(data "iVBORw0KGgoAAAANSUhEUgAAAk8AAAE6CAYAAAAPwLaBAAAABHNCSVQICAgIfAhkiAAAIABJREFU"
 			"eJzs3XdYFNf+x/H3siy99yYgTUEFLKiI2Av2rjGWlJtqNDH1mvhLr6aZxJvqTW6MJsZEjbF3o1Fs"
@@ -3353,7 +3353,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "06cb44af-01a5-4f1c-b776-59e3a65fabe1")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR079"
 			(at 182.88 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -3414,7 +3414,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/f256c00d-2170-4eef-a13f-c3325a813e7e"
-					(reference "#PWR053")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -3431,7 +3431,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0a89d160-6e6f-4506-bec9-7096e1333445")
-		(property "Reference" "C6"
+		(property "Reference" "C25"
 			(at 113.03 93.9862 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3539,7 +3539,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/f256c00d-2170-4eef-a13f-c3325a813e7e"
-					(reference "C6")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -3557,7 +3557,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0b964ace-2a0f-4a88-a3bd-9c8652952031")
-		(property "Reference" "R13"
+		(property "Reference" "R18"
 			(at 171.45 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3643,7 +3643,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/f256c00d-2170-4eef-a13f-c3325a813e7e"
-					(reference "R13")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -3662,7 +3662,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "138c91fe-cfda-469d-8485-9b02664aa6e9")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR075"
 			(at 194.31 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -3723,7 +3723,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/f256c00d-2170-4eef-a13f-c3325a813e7e"
-					(reference "#PWR052")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -3741,7 +3741,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "153f3314-55be-4523-8199-f88611ab02a3")
-		(property "Reference" "#PWR054"
+		(property "Reference" "#PWR074"
 			(at 222.25 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3801,7 +3801,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/f256c00d-2170-4eef-a13f-c3325a813e7e"
-					(reference "#PWR054")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -3819,7 +3819,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "204b1296-b1b8-4682-aa72-adf26188f7eb")
-		(property "Reference" "D7"
+		(property "Reference" "D17"
 			(at 186.69 115.8874 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3916,7 +3916,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/f256c00d-2170-4eef-a13f-c3325a813e7e"
-					(reference "D7")
+					(reference "D17")
 					(unit 1)
 				)
 			)
@@ -3933,7 +3933,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "275161b8-6aaa-4a03-8517-f859f73d6999")
-		(property "Reference" "C8"
+		(property "Reference" "C27"
 			(at 198.12 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4041,7 +4041,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/f256c00d-2170-4eef-a13f-c3325a813e7e"
-					(reference "C8")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -4059,7 +4059,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e1ed9e8-b991-4860-bc3a-037bdf829db5")
-		(property "Reference" "D6"
+		(property "Reference" "D16"
 			(at 73.9775 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4165,7 +4165,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/f256c00d-2170-4eef-a13f-c3325a813e7e"
-					(reference "D6")
+					(reference "D16")
 					(unit 1)
 				)
 			)
@@ -4184,7 +4184,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3a3714ea-7687-4ec1-a49f-eea492f401bc")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR078"
 			(at 168.91 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -4245,7 +4245,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/f256c00d-2170-4eef-a13f-c3325a813e7e"
-					(reference "#PWR051")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -4263,7 +4263,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3cc695c6-8dce-4442-9e2a-d7d632573016")
-		(property "Reference" "#PWR058"
+		(property "Reference" "#PWR072"
 			(at 115.57 104.775 0)
 			(hide yes)
 			(show_name no)
@@ -4324,7 +4324,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/f256c00d-2170-4eef-a13f-c3325a813e7e"
-					(reference "#PWR058")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -4343,7 +4343,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4c75c8b5-81bc-4f5a-bd87-5456d967e372")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR076"
 			(at 212.09 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -4404,7 +4404,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/f256c00d-2170-4eef-a13f-c3325a813e7e"
-					(reference "#PWR059")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -4422,7 +4422,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5735d751-1c0d-497f-8072-252361b8b6b7")
-		(property "Reference" "U?"
+		(property "Reference" "U4"
 			(at 134.62 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4518,7 +4518,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/f256c00d-2170-4eef-a13f-c3325a813e7e"
-					(reference "U?")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -4537,7 +4537,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7b5ea312-74d5-47c6-b2f8-df6ca120bd4b")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR077"
 			(at 121.92 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -4598,7 +4598,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/f256c00d-2170-4eef-a13f-c3325a813e7e"
-					(reference "#PWR050")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -4616,7 +4616,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7e99609b-8db4-4334-924f-bdab106c726a")
-		(property "Reference" "C5"
+		(property "Reference" "C24"
 			(at 100.965 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4724,7 +4724,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/f256c00d-2170-4eef-a13f-c3325a813e7e"
-					(reference "C5")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -4742,7 +4742,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7f6d3f08-067e-4b8b-94c3-531f7e2ce7d5")
-		(property "Reference" "R11"
+		(property "Reference" "R16"
 			(at 171.45 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4828,7 +4828,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/f256c00d-2170-4eef-a13f-c3325a813e7e"
-					(reference "R11")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -4845,7 +4845,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "83b1075b-272d-4e82-90c2-3e8e4ee5c63e")
-		(property "Reference" "C9"
+		(property "Reference" "C28"
 			(at 215.9 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4953,7 +4953,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/f256c00d-2170-4eef-a13f-c3325a813e7e"
-					(reference "C9")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -5073,7 +5073,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ae4abb6f-35ef-48c2-8a7d-2bfacca63c08")
-		(property "Reference" "R12"
+		(property "Reference" "R17"
 			(at 185.42 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5181,7 +5181,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/f256c00d-2170-4eef-a13f-c3325a813e7e"
-					(reference "R12")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -5199,7 +5199,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c15610c6-8f4e-46ac-89ec-f2ec37a7ffd7")
-		(property "Reference" "#PWR057"
+		(property "Reference" "#PWR071"
 			(at 62.23 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -5259,7 +5259,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/f256c00d-2170-4eef-a13f-c3325a813e7e"
-					(reference "#PWR057")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -5278,7 +5278,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c5ae2ed4-f842-427f-bddf-bc9263b606f5")
-		(property "Reference" "#PWR055"
+		(property "Reference" "#PWR073"
 			(at 104.14 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -5339,7 +5339,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/f256c00d-2170-4eef-a13f-c3325a813e7e"
-					(reference "#PWR055")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -5357,7 +5357,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "de8ce010-df66-4f95-808d-74fdecd91d13")
-		(property "Reference" "#PWR056"
+		(property "Reference" "#PWR070"
 			(at 62.23 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -5417,7 +5417,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/f256c00d-2170-4eef-a13f-c3325a813e7e"
-					(reference "#PWR056")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -5435,7 +5435,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e51ac986-949f-4909-a1e9-4cb542089493")
-		(property "Reference" "C7"
+		(property "Reference" "C26"
 			(at 149.86 93.9862 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5543,7 +5543,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/f256c00d-2170-4eef-a13f-c3325a813e7e"
-					(reference "C7")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -5561,7 +5561,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fb5f379c-0fd7-482f-98eb-9c2e5b1eef69")
-		(property "Reference" "D5"
+		(property "Reference" "D15"
 			(at 73.9775 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5667,7 +5667,7 @@
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/f256c00d-2170-4eef-a13f-c3325a813e7e"
-					(reference "D5")
+					(reference "D15")
 					(unit 1)
 				)
 			)

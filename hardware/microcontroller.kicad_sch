@@ -7466,6 +7466,16 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 162.56) (xy 223.52 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59333f27-8661-474a-a16b-42c780198dd5")
+	)
+	(wire
+		(pts
 			(xy 139.7 198.12) (xy 154.94 198.12)
 		)
 		(stroke
@@ -8383,6 +8393,16 @@
 			(type default)
 		)
 		(uuid "adb3dd1e-b878-4c3c-9583-5d1f820e6979")
+	)
+	(wire
+		(pts
+			(xy 210.82 165.1) (xy 223.52 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adf0eb57-a878-4221-aa35-0d8fd9eb38d7")
 	)
 	(wire
 		(pts
@@ -16146,7 +16166,7 @@
 	)
 	(hierarchical_label "MOSFET_A"
 		(shape output)
-		(at 248.92 190.5 0)
+		(at 223.52 162.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16813,7 +16833,7 @@
 	)
 	(hierarchical_label "MOSFET_B"
 		(shape output)
-		(at 248.92 193.04 0)
+		(at 223.52 165.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)

@@ -1700,11 +1700,12 @@
 	)
 	(text "Series resistors used\nfor dampening and\nMCU protection."
 		(exclude_from_sim no)
-		(at 193.04 120.65 0)
+		(at 195.58 120.65 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
+			(justify right)
 		)
 		(uuid "9d41f352-1ba7-4989-aaa2-19dc49e2c884")
 	)
@@ -1780,6 +1781,17 @@
 			)
 		)
 		(uuid "fbd7e180-be76-4758-8d20-0b2c14973cda")
+	)
+	(text "Passives form 16kHz\nlow-pass."
+		(exclude_from_sim no)
+		(at 199.39 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ff93ec7c-49fb-4beb-a7ab-03b258e78f39")
 	)
 	(junction
 		(at 149.86 140.97)

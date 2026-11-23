@@ -29838,22 +29838,22 @@
 			)
 		)
 		(pin "3"
-			(uuid "f9554142-2c5f-4bd1-89b1-97d6b8439ad3")
+			(uuid "f9554142-2c5f-4bd1-89b1-97d6b8439ad4")
 		)
 		(pin "6"
-			(uuid "efedb4c5-8346-45f4-b1de-672656afe1b0")
+			(uuid "efedb4c5-8346-45f4-b1de-672656afe1b1")
 		)
 		(pin "2"
-			(uuid "f661c406-9f0b-431e-9875-a38249b96f31")
+			(uuid "f661c406-9f0b-431e-9875-a38249b96f32")
 		)
 		(pin "1"
-			(uuid "340f7843-cc65-4da6-8aaa-ace3ec95eb40")
+			(uuid "340f7843-cc65-4da6-8aaa-ace3ec95eb41")
 		)
 		(pin "4"
-			(uuid "dc804e53-7c02-4558-a148-bb004a0e3945")
+			(uuid "dc804e53-7c02-4558-a148-bb004a0e3946")
 		)
 		(pin "5"
-			(uuid "24c203ab-4d4a-4977-896a-5aaf83c24c2b")
+			(uuid "24c203ab-4d4a-4977-896a-5aaf83c24c2c")
 		)
 		(instances
 			(project "stepping-stone"

@@ -4300,7 +4300,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 256.54 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4333,7 +4333,7 @@
 				)
 			)
 		)
-		(property "Part Number" "S3B-XH-A"
+		(property "Part Number" "B3B-XH-A"
 			(at 256.54 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4344,7 +4344,7 @@
 				)
 			)
 		)
-		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/S3B-XH-A/1651048"
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/B3B-XH-A/1651046?s=N4IgjCBcoBw1oDGUBmBDANgZwKYBoQB7KAbXADYBOAJkoFYQCxqwBma8kAXQIAcAXKCADK-AE4BLAHYBzEAF8CAWgjQQySOmz4ipEABY6DLopBL9Cdaky4CxSGVYB2F93nugA"
 			(at 256.54 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4486,7 +4486,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 72.39 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4519,7 +4519,7 @@
 				)
 			)
 		)
-		(property "Part Number" "S3B-XH-A"
+		(property "Part Number" "B3B-XH-A"
 			(at 72.39 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4530,7 +4530,7 @@
 				)
 			)
 		)
-		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/S3B-XH-A/1651048"
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/B3B-XH-A/1651046?s=N4IgjCBcoBw1oDGUBmBDANgZwKYBoQB7KAbXADYBOAJkoFYQCxqwBma8kAXQIAcAXKCADK-AE4BLAHYBzEAF8CAWgjQQySOmz4ipEABY6DLopBL9Cdaky4CxSGVYB2F93nugA"
 			(at 72.39 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -6362,7 +6362,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 72.39 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6395,7 +6395,7 @@
 				)
 			)
 		)
-		(property "Part Number" "S3B-XH-A"
+		(property "Part Number" "B3B-XH-A"
 			(at 72.39 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6406,7 +6406,7 @@
 				)
 			)
 		)
-		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/S3B-XH-A/1651048"
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/B3B-XH-A/1651046?s=N4IgjCBcoBw1oDGUBmBDANgZwKYBoQB7KAbXADYBOAJkoFYQCxqwBma8kAXQIAcAXKCADK-AE4BLAHYBzEAF8CAWgjQQySOmz4ipEABY6DLopBL9Cdaky4CxSGVYB2F93nugA"
 			(at 72.39 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6548,7 +6548,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 256.54 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -6581,7 +6581,7 @@
 				)
 			)
 		)
-		(property "Part Number" "S3B-XH-A"
+		(property "Part Number" "B3B-XH-A"
 			(at 256.54 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -6592,7 +6592,7 @@
 				)
 			)
 		)
-		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/S3B-XH-A/1651048"
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/B3B-XH-A/1651046?s=N4IgjCBcoBw1oDGUBmBDANgZwKYBoQB7KAbXADYBOAJkoFYQCxqwBma8kAXQIAcAXKCADK-AE4BLAHYBzEAF8CAWgjQQySOmz4ipEABY6DLopBL9Cdaky4CxSGVYB2F93nugA"
 			(at 256.54 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -8867,7 +8867,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 134.62 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -8900,7 +8900,7 @@
 				)
 			)
 		)
-		(property "Part Number" "S3B-XH-A"
+		(property "Part Number" "B3B-XH-A"
 			(at 134.62 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -8911,7 +8911,7 @@
 				)
 			)
 		)
-		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/S3B-XH-A/1651048"
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/B3B-XH-A/1651046?s=N4IgjCBcoBw1oDGUBmBDANgZwKYBoQB7KAbXADYBOAJkoFYQCxqwBma8kAXQIAcAXKCADK-AE4BLAHYBzEAF8CAWgjQQySOmz4ipEABY6DLopBL9Cdaky4CxSGVYB2F93nugA"
 			(at 134.62 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -9799,7 +9799,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 195.58 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -9832,7 +9832,7 @@
 				)
 			)
 		)
-		(property "Part Number" "S3B-XH-A"
+		(property "Part Number" "B3B-XH-A"
 			(at 195.58 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -9843,7 +9843,7 @@
 				)
 			)
 		)
-		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/S3B-XH-A/1651048"
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/B3B-XH-A/1651046?s=N4IgjCBcoBw1oDGUBmBDANgZwKYBoQB7KAbXADYBOAJkoFYQCxqwBma8kAXQIAcAXKCADK-AE4BLAHYBzEAF8CAWgjQQySOmz4ipEABY6DLopBL9Cdaky4CxSGVYB2F93nugA"
 			(at 195.58 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -10815,7 +10815,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 134.62 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -10848,7 +10848,7 @@
 				)
 			)
 		)
-		(property "Part Number" "S3B-XH-A"
+		(property "Part Number" "B3B-XH-A"
 			(at 134.62 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -10859,7 +10859,7 @@
 				)
 			)
 		)
-		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/S3B-XH-A/1651048"
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/B3B-XH-A/1651046?s=N4IgjCBcoBw1oDGUBmBDANgZwKYBoQB7KAbXADYBOAJkoFYQCxqwBma8kAXQIAcAXKCADK-AE4BLAHYBzEAF8CAWgjQQySOmz4ipEABY6DLopBL9Cdaky4CxSGVYB2F93nugA"
 			(at 134.62 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -12689,7 +12689,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 195.58 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -12722,7 +12722,7 @@
 				)
 			)
 		)
-		(property "Part Number" "S3B-XH-A"
+		(property "Part Number" "B3B-XH-A"
 			(at 195.58 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -12733,7 +12733,7 @@
 				)
 			)
 		)
-		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/S3B-XH-A/1651048"
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/B3B-XH-A/1651046?s=N4IgjCBcoBw1oDGUBmBDANgZwKYBoQB7KAbXADYBOAJkoFYQCxqwBma8kAXQIAcAXKCADK-AE4BLAHYBzEAF8CAWgjQQySOmz4ipEABY6DLopBL9Cdaky4CxSGVYB2F93nugA"
 			(at 195.58 139.7 0)
 			(hide yes)
 			(show_name no)

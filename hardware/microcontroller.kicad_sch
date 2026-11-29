@@ -16079,7 +16079,7 @@
 		)
 		(uuid "1182d773-271f-40f9-b6f1-f3b73817ee3e")
 	)
-	(label "USER_LED_0"
+	(label "USER_LED_1"
 		(at 223.52 185.42 180)
 		(effects
 			(font
@@ -16089,7 +16089,7 @@
 		)
 		(uuid "1290769d-9dc2-4e1e-b111-53424a953787")
 	)
-	(label "USER_LED_3"
+	(label "USER_LED_4"
 		(at 321.31 217.17 0)
 		(effects
 			(font
@@ -16099,7 +16099,7 @@
 		)
 		(uuid "22051736-bff5-43ad-af7c-6f494204dff9")
 	)
-	(label "USER_BTN_3"
+	(label "USER_BTN_4"
 		(at 139.7 147.32 0)
 		(effects
 			(font
@@ -16119,7 +16119,7 @@
 		)
 		(uuid "2d16775c-e98d-4e27-b853-ce9610ede2d1")
 	)
-	(label "USER_BTN_3"
+	(label "USER_BTN_4"
 		(at 392.43 219.71 0)
 		(effects
 			(font
@@ -16129,7 +16129,7 @@
 		)
 		(uuid "2f70ac3b-57f0-499d-9404-27f3aed0d1e0")
 	)
-	(label "USER_LED_2"
+	(label "USER_LED_3"
 		(at 223.52 180.34 180)
 		(effects
 			(font
@@ -16159,7 +16159,7 @@
 		)
 		(uuid "3f3423cf-b84f-4a49-b802-1263ccfed65f")
 	)
-	(label "USER_LED_1"
+	(label "USER_LED_2"
 		(at 321.31 196.85 0)
 		(effects
 			(font
@@ -16189,7 +16189,7 @@
 		)
 		(uuid "4f471374-0d87-4573-a85b-a96d295ee832")
 	)
-	(label "USER_BTN_1"
+	(label "USER_BTN_2"
 		(at 139.7 152.4 0)
 		(effects
 			(font
@@ -16293,7 +16293,7 @@
 			)
 		)
 	)
-	(label "USER_LED_2"
+	(label "USER_LED_3"
 		(at 321.31 207.01 0)
 		(effects
 			(font
@@ -16303,7 +16303,7 @@
 		)
 		(uuid "9aa27d4a-f83b-4cbb-ad99-5b6e55eee935")
 	)
-	(label "USER_BTN_2"
+	(label "USER_BTN_3"
 		(at 139.7 149.86 0)
 		(effects
 			(font
@@ -16323,7 +16323,7 @@
 		)
 		(uuid "9c882df8-b6bb-4d3a-bebc-78576439019c")
 	)
-	(label "USER_LED_1"
+	(label "USER_LED_2"
 		(at 223.52 182.88 180)
 		(effects
 			(font
@@ -16333,7 +16333,7 @@
 		)
 		(uuid "9e0c0502-4168-44af-ae15-fe01ebd23b92")
 	)
-	(label "USER_BTN_0"
+	(label "USER_BTN_1"
 		(at 139.7 154.94 0)
 		(effects
 			(font
@@ -16343,7 +16343,7 @@
 		)
 		(uuid "a908f53e-ee70-4541-9da7-c07a29268e1f")
 	)
-	(label "USER_BTN_4"
+	(label "USER_BTN_5"
 		(at 377.19 200.66 0)
 		(effects
 			(font
@@ -16353,7 +16353,7 @@
 		)
 		(uuid "ae82bbd3-a2f3-4dde-b127-9bc323440a12")
 	)
-	(label "USER_LED_0"
+	(label "USER_LED_1"
 		(at 321.31 186.69 0)
 		(effects
 			(font
@@ -16363,7 +16363,7 @@
 		)
 		(uuid "b0987232-4558-4762-8a91-bec22050690f")
 	)
-	(label "USER_LED_3"
+	(label "USER_LED_4"
 		(at 139.7 157.48 0)
 		(effects
 			(font
@@ -16373,7 +16373,7 @@
 		)
 		(uuid "b7e0a6a3-e4bf-4cde-b7ee-ad3e08df9c39")
 	)
-	(label "USER_BTN_0"
+	(label "USER_BTN_1"
 		(at 359.41 181.61 0)
 		(effects
 			(font
@@ -16383,7 +16383,7 @@
 		)
 		(uuid "ba1b761a-cda4-4c15-8e03-dc06c10e79e8")
 	)
-	(label "USER_BTN_1"
+	(label "USER_BTN_2"
 		(at 359.41 219.71 0)
 		(effects
 			(font
@@ -16403,7 +16403,7 @@
 		)
 		(uuid "e2126297-8acc-4b38-a8bd-bec27cbcf50a")
 	)
-	(label "USER_BTN_4"
+	(label "USER_BTN_5"
 		(at 139.7 144.78 0)
 		(effects
 			(font
@@ -16443,7 +16443,7 @@
 		)
 		(uuid "f166101a-cd6c-4674-bec5-9697ff2f0ad5")
 	)
-	(label "USER_BTN_2"
+	(label "USER_BTN_3"
 		(at 392.43 181.61 0)
 		(effects
 			(font
@@ -22835,7 +22835,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "USER3"
+		(property "Value" "USER4"
 			(at 410.21 226.06 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22960,7 +22960,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "USER1"
+		(property "Value" "USER2"
 			(at 377.19 226.06 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24139,7 +24139,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "USER0"
+		(property "Value" "USER1"
 			(at 377.19 187.96 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26015,7 +26015,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "USER2"
+		(property "Value" "USER3"
 			(at 410.21 187.96 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27357,7 +27357,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "USER4"
+		(property "Value" "USER5"
 			(at 394.97 207.01 90)
 			(show_name no)
 			(do_not_autoplace no)

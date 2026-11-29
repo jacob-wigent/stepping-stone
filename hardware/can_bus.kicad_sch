@@ -28391,7 +28391,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_PH_S3B-PH-K_1x03_P2.00mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical"
 			(at 166.37 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -28424,7 +28424,7 @@
 				)
 			)
 		)
-		(property "Part Number" "S3B-PH-K-S"
+		(property "Part Number" "B3B-PH-K-S"
 			(at 166.37 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -28435,7 +28435,7 @@
 				)
 			)
 		)
-		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/S3B-PH-K-S/926627"
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/B3B-PH-K-S/926612?s=N4IgjCBcoBw1oDGUBmBDANgZwKYBoQB7KAbXADYBOAJkoFYQBdAgBwBcoQBlNgJwEsAdgHMQAXwIBaCNBDJI6bPiKkQAFjoNGEkJLUI5qTLgLFIZAMwB2NdSZiHQA"
 			(at 166.37 118.11 0)
 			(hide yes)
 			(show_name no)

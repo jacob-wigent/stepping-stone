@@ -2063,7 +2063,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S2B-XH-A-1_1x02_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 			(at 96.52 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -2086,6 +2086,28 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 96.52 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "B2B-XH-A"
+			(at 96.52 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045?s=N4IgjCBcoBw1oDGUBmBDANgZwKYBoQB7KAbXADYBOAJkoFYQCxqwBma8kAXQIAcAXKCADK-AE4BLAHYBzEAF8CAWgjQQySOmz4ipEABY6DLopBL9Cdaky4CxSGVYB2F93nugA"
 			(at 96.52 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -2144,7 +2166,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_S2B-XH-A-1_1x02_P2.50mm_Horizontal"
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 			(at 166.37 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -2167,6 +2189,28 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 166.37 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "B2B-XH-A"
+			(at 166.37 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/B2B-XH-A/1651045?s=N4IgjCBcoBw1oDGUBmBDANgZwKYBoQB7KAbXADYBOAJkoFYQCxqwBma8kAXQIAcAXKCADK-AE4BLAHYBzEAF8CAWgjQQySOmz4ipEABY6DLopBL9Cdaky4CxSGVYB2F93nugA"
 			(at 166.37 99.06 0)
 			(hide yes)
 			(show_name no)

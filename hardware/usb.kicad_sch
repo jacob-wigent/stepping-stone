@@ -3243,7 +3243,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 125.73 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3367,7 +3367,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
 			(at 96.52 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3400,7 +3400,7 @@
 				)
 			)
 		)
-		(property "Part Number" ""
+		(property "Part Number" "USB4105-GF-A"
 			(at 92.71 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3411,7 +3411,7 @@
 				)
 			)
 		)
-		(property "Vendor URL" ""
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/gct/USB4105-GF-A/11198441?s=N4IgjCBcoEwBxVAYygMwIYBsDOBTANCAPZQDaIALGHAMwCcArCALqEAOALlCAMocBOASwB2AcxABfKUA"
 			(at 92.71 102.87 0)
 			(hide yes)
 			(show_name no)

@@ -6813,7 +6813,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 199.39 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -8340,7 +8340,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 210.82 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -8700,7 +8700,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal"
 			(at 220.98 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -8723,6 +8723,28 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 220.98 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "S4B-PH-K-S"
+			(at 220.98 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/S4B-PH-K-S/926628?s=N4IgjCBcoBw1oDGUBmBDANgZwKYBoQB7KAbRACYAGAZjADYB2EAXQIAcAXKEAZQ4CcAlgDsA5iAC%2BBALQRoIZJHTZ8RUiAAsAVi0spIaRoQLUmXAWKQy1BhvJ6JEoA"
 			(at 220.98 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -9280,7 +9302,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal"
 			(at 130.81 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -9303,6 +9325,28 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 130.81 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "S4B-PH-K-S"
+			(at 130.81 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/S4B-PH-K-S/926628?s=N4IgjCBcoBw1oDGUBmBDANgZwKYBoQB7KAbRACYAGAZjADYB2EAXQIAcAXKEAZQ4CcAlgDsA5iAC%2BBALQRoIZJHTZ8RUiAAsAVi0spIaRoQLUmXAWKQy1BhvJ6JEoA"
 			(at 130.81 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -9472,7 +9516,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal"
 			(at 130.81 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -9495,6 +9539,28 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 130.81 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "S4B-PH-K-S"
+			(at 130.81 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/jst-sales-america-inc/S4B-PH-K-S/926628?s=N4IgjCBcoBw1oDGUBmBDANgZwKYBoQB7KAbRACYAGAZjADYB2EAXQIAcAXKEAZQ4CcAlgDsA5iAC%2BBALQRoIZJHTZ8RUiAAsAVi0spIaRoQLUmXAWKQy1BhvJ6JEoA"
 			(at 130.81 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -11357,7 +11423,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 207.01 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -13416,7 +13482,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 203.2 144.78 0)
 			(hide yes)
 			(show_name no)

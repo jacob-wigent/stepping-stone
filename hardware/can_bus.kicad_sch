@@ -27634,6 +27634,26 @@
 		)
 		(uuid "146f4999-bc0b-4349-81ee-b4ea5a9f7c04")
 	)
+	(label "CAN-"
+		(at 154.94 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b4f1da45-cbc9-4496-b5b8-70388d3c33f6")
+	)
+	(label "CAN+"
+		(at 154.94 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fba613d8-517d-4d71-9d2e-b0dbcb2fdc40")
+	)
 	(hierarchical_label "TXD"
 		(shape input)
 		(at 125.73 128.27 180)

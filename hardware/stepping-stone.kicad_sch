@@ -76887,7 +76887,7 @@
 				)
 			)
 		)
-		(property "Value" "74AUC2G08"
+		(property "Value" "SN74LVC2G08QDCURQ1"
 			(at 209.55 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76930,7 +76930,7 @@
 				)
 			)
 		)
-		(property "Part Number" ""
+		(property "Part Number" "SN74LVC2G08QDCURQ1"
 			(at 210.82 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -76941,7 +76941,7 @@
 				)
 			)
 		)
-		(property "Vendor URL" ""
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC2G08QDCURQ1/13627073?s=N4IgTCBcDaIOwBYAyA1AwmA4gBgBwgF0BfIA"
 			(at 210.82 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -77898,7 +77898,7 @@
 				)
 			)
 		)
-		(property "Value" "74AUC2G08"
+		(property "Value" "SN74LVC2G08QDCURQ1"
 			(at 210.1739 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -77941,7 +77941,7 @@
 				)
 			)
 		)
-		(property "Part Number" ""
+		(property "Part Number" "SN74LVC2G08QDCURQ1"
 			(at 209.55 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -77952,7 +77952,7 @@
 				)
 			)
 		)
-		(property "Vendor URL" ""
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/texas-instruments/SN74LVC2G08QDCURQ1/13627073?s=N4IgTCBcDaIOwBYAyA1AwmA4gBgBwgF0BfIA"
 			(at 209.55 157.48 0)
 			(hide yes)
 			(show_name no)

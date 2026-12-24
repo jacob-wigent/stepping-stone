@@ -6543,6 +6543,17 @@
 		)
 		(uuid "6820ae21-c83e-451e-b59e-223fd9e5aef8")
 	)
+	(text "LED GPIOs configured as current sinks\ndue to current sourcing limitation."
+		(exclude_from_sim no)
+		(at 314.96 175.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "84556551-c7f0-4b38-b992-4156e024c8e0")
+	)
 	(text "Scales max 30.3V down to 3.3V VDDA, safely\ncovering the 29V TMC2209 limit.\nNode features a Thevenin equivalent resistance\n(Req) of 1.96kΩ [(18k × 2.2k) / (18k + 2.2k)].\nPaired with a 10nF capacitor to form an 8.1kHz\nlow-pass filter corner (Tau = 19.6µs, Settling = 98µs).\nThis blocks 20kHz+ TMC2209 chopper noise while \nreacting fast enough (<100µs) to capture emergency\nback-EMF spikes.\n\nRoute directly to an STM32G4 OPAMP configured as a \n Voltage Follower. Its high input impedance prevents\ndivider loading, and its near-zero output impedance\nguarantees fast, precise ADC sampling."
 		(exclude_from_sim no)
 		(at 369.57 148.59 0)
@@ -6588,6 +6599,12 @@
 		(uuid "f0e3b704-30a9-4ff0-8d83-1bbe2c576448")
 	)
 	(junction
+		(at 248.92 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "00b2e016-e7fa-432c-a7de-823308685dd5")
+	)
+	(junction
 		(at 349.25 127)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6598,6 +6615,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "133af08a-dbd0-403b-84db-539d25c207d3")
+	)
+	(junction
+		(at 245.11 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "13e61176-3608-4515-b797-29fc095ebd46")
 	)
 	(junction
 		(at 387.35 200.66)
@@ -6654,6 +6677,12 @@
 		(uuid "4732795e-7531-45b5-ad63-5088a061cdbe")
 	)
 	(junction
+		(at 238.76 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "49fac14e-1b8e-4b40-a108-6b0ca56dc105")
+	)
+	(junction
 		(at 243.84 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6670,6 +6699,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "51ac308e-8441-4695-9c9c-b61a3522833d")
+	)
+	(junction
+		(at 123.19 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5783dfcb-b0f8-4606-8070-94f1f5806298")
 	)
 	(junction
 		(at 77.47 48.26)
@@ -6690,6 +6725,12 @@
 		(uuid "632ab37f-eb67-4898-9719-f6b0f00083be")
 	)
 	(junction
+		(at 123.19 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "667df505-2d02-4b3c-8f8f-1d9921026e30")
+	)
+	(junction
 		(at 402.59 219.71)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6700,6 +6741,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6a63c617-23e8-4f6a-96b9-0043318e607f")
+	)
+	(junction
+		(at 123.19 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "77c69899-8eff-48fd-8d8a-84a6ce7d8a3b")
 	)
 	(junction
 		(at 185.42 48.26)
@@ -6870,6 +6917,12 @@
 		(uuid "f0b5e08a-8212-420d-bea6-590922d94717")
 	)
 	(junction
+		(at 386.08 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f5684fa3-81f9-4e42-ba20-e99e3619850a")
+	)
+	(junction
 		(at 402.59 181.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7025,6 +7078,16 @@
 	)
 	(wire
 		(pts
+			(xy 245.11 162.56) (xy 251.46 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "054e0487-87f6-4058-99a7-cdb9de2064a4")
+	)
+	(wire
+		(pts
 			(xy 77.47 55.88) (xy 77.47 54.61)
 		)
 		(stroke
@@ -7035,7 +7098,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 160.02) (xy 154.94 160.02)
+			(xy 119.38 160.02) (xy 123.19 160.02)
 		)
 		(stroke
 			(width 0)
@@ -7105,7 +7168,7 @@
 	)
 	(wire
 		(pts
-			(xy 403.86 109.22) (xy 405.13 109.22)
+			(xy 403.86 106.68) (xy 405.13 106.68)
 		)
 		(stroke
 			(width 0)
@@ -7155,7 +7218,7 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 207.01) (xy 332.74 207.01)
+			(xy 350.52 208.28) (xy 337.82 208.28)
 		)
 		(stroke
 			(width 0)
@@ -7195,7 +7258,7 @@
 	)
 	(wire
 		(pts
-			(xy 379.73 106.68) (xy 386.08 106.68)
+			(xy 379.73 104.14) (xy 386.08 104.14)
 		)
 		(stroke
 			(width 0)
@@ -7505,7 +7568,7 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 196.85) (xy 332.74 196.85)
+			(xy 350.52 198.12) (xy 337.82 198.12)
 		)
 		(stroke
 			(width 0)
@@ -7602,6 +7665,16 @@
 			(type default)
 		)
 		(uuid "4cd8ecbe-b81e-4abb-9b88-99f104e64d8a")
+	)
+	(wire
+		(pts
+			(xy 248.92 165.1) (xy 248.92 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dbf494e-5d67-4024-9c7f-24e5e72bec36")
 	)
 	(wire
 		(pts
@@ -7705,13 +7778,23 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 162.56) (xy 223.52 162.56)
+			(xy 210.82 162.56) (xy 245.11 162.56)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "59333f27-8661-474a-a16b-42c780198dd5")
+	)
+	(wire
+		(pts
+			(xy 245.11 162.56) (xy 245.11 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a8886c2-35f0-4899-9012-ced20fddbb5a")
 	)
 	(wire
 		(pts
@@ -7825,7 +7908,7 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 217.17) (xy 332.74 217.17)
+			(xy 350.52 218.44) (xy 337.82 218.44)
 		)
 		(stroke
 			(width 0)
@@ -7935,7 +8018,7 @@
 	)
 	(wire
 		(pts
-			(xy 403.86 104.14) (xy 405.13 104.14)
+			(xy 403.86 101.6) (xy 405.13 101.6)
 		)
 		(stroke
 			(width 0)
@@ -8075,7 +8158,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 106.68) (xy 223.52 106.68)
+			(xy 210.82 106.68) (xy 238.76 106.68)
 		)
 		(stroke
 			(width 0)
@@ -8105,7 +8188,7 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 186.69) (xy 332.74 186.69)
+			(xy 350.52 187.96) (xy 337.82 187.96)
 		)
 		(stroke
 			(width 0)
@@ -8185,7 +8268,7 @@
 	)
 	(wire
 		(pts
-			(xy 405.13 109.22) (xy 405.13 110.49)
+			(xy 405.13 106.68) (xy 405.13 107.95)
 		)
 		(stroke
 			(width 0)
@@ -8195,7 +8278,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 104.14) (xy 154.94 104.14)
+			(xy 119.38 104.14) (xy 123.19 104.14)
 		)
 		(stroke
 			(width 0)
@@ -8245,6 +8328,26 @@
 	)
 	(wire
 		(pts
+			(xy 248.92 165.1) (xy 251.46 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "864b6bf1-b9fe-46e7-a7bf-b59694847a01")
+	)
+	(wire
+		(pts
+			(xy 123.19 104.14) (xy 154.94 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86a667e3-fff5-424e-9b45-1230968cf6a6")
+	)
+	(wire
+		(pts
 			(xy 292.1 116.84) (xy 303.53 116.84)
 		)
 		(stroke
@@ -8272,6 +8375,16 @@
 			(type default)
 		)
 		(uuid "880309d8-ae29-404e-aa72-526e25928e0d")
+	)
+	(wire
+		(pts
+			(xy 123.19 172.72) (xy 154.94 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8924c8f6-75df-4d80-ab92-b9cc293fbf6d")
 	)
 	(wire
 		(pts
@@ -8555,7 +8668,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 172.72) (xy 154.94 172.72)
+			(xy 119.38 172.72) (xy 123.19 172.72)
 		)
 		(stroke
 			(width 0)
@@ -8615,6 +8728,16 @@
 	)
 	(wire
 		(pts
+			(xy 238.76 106.68) (xy 241.3 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa4b303c-583a-4611-ad20-73d4816bc162")
+	)
+	(wire
+		(pts
 			(xy 139.7 93.98) (xy 154.94 93.98)
 		)
 		(stroke
@@ -8645,7 +8768,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 165.1) (xy 223.52 165.1)
+			(xy 210.82 165.1) (xy 248.92 165.1)
 		)
 		(stroke
 			(width 0)
@@ -9125,7 +9248,7 @@
 	)
 	(wire
 		(pts
-			(xy 405.13 104.14) (xy 405.13 102.87)
+			(xy 405.13 101.6) (xy 405.13 100.33)
 		)
 		(stroke
 			(width 0)
@@ -9162,6 +9285,16 @@
 			(type default)
 		)
 		(uuid "e725aaab-bfae-411c-87df-fb239df5b6bf")
+	)
+	(wire
+		(pts
+			(xy 123.19 160.02) (xy 154.94 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8b45cf2-3ebc-4498-b5fa-f99fb3f767b3")
 	)
 	(wire
 		(pts
@@ -16090,12 +16223,12 @@
 		(uuid "1290769d-9dc2-4e1e-b111-53424a953787")
 	)
 	(label "USER_LED_4"
-		(at 321.31 217.17 0)
+		(at 350.52 218.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "22051736-bff5-43ad-af7c-6f494204dff9")
 	)
@@ -16160,12 +16293,12 @@
 		(uuid "3f3423cf-b84f-4a49-b802-1263ccfed65f")
 	)
 	(label "USER_LED_2"
-		(at 321.31 196.85 0)
+		(at 350.52 198.12 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "45e7de41-b20f-43cc-a5e5-b67a445244d4")
 	)
@@ -16294,12 +16427,12 @@
 		)
 	)
 	(label "USER_LED_3"
-		(at 321.31 207.01 0)
+		(at 350.52 208.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "9aa27d4a-f83b-4cbb-ad99-5b6e55eee935")
 	)
@@ -16354,12 +16487,12 @@
 		(uuid "ae82bbd3-a2f3-4dde-b127-9bc323440a12")
 	)
 	(label "USER_LED_1"
-		(at 321.31 186.69 0)
+		(at 350.52 187.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "b0987232-4558-4762-8a91-bec22050690f")
 	)
@@ -16394,7 +16527,7 @@
 		(uuid "ba8160a4-4097-45bf-8eb3-5d38825e5ea9")
 	)
 	(label "BOOT0"
-		(at 379.73 106.68 0)
+		(at 379.73 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16455,7 +16588,7 @@
 	)
 	(hierarchical_label "MOSFET_A"
 		(shape output)
-		(at 223.52 162.56 0)
+		(at 251.46 162.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16524,7 +16657,7 @@
 	)
 	(hierarchical_label "DRV1_EN"
 		(shape output)
-		(at 139.7 104.14 180)
+		(at 119.38 104.14 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16719,7 +16852,7 @@
 	)
 	(hierarchical_label "DRV3_EN"
 		(shape output)
-		(at 139.7 160.02 180)
+		(at 119.38 160.02 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17015,7 +17148,7 @@
 	)
 	(hierarchical_label "DRV4_EN"
 		(shape output)
-		(at 139.7 172.72 180)
+		(at 119.38 172.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17122,7 +17255,7 @@
 	)
 	(hierarchical_label "MOSFET_B"
 		(shape output)
-		(at 223.52 165.1 0)
+		(at 251.46 165.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17588,7 +17721,7 @@
 	)
 	(hierarchical_label "DRV2_EN"
 		(shape output)
-		(at 223.52 106.68 0)
+		(at 241.3 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17874,7 +18007,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 336.55 186.69 90)
+		(at 326.39 187.96 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -17885,7 +18018,7 @@
 		(dnp no)
 		(uuid "05195ef2-e357-4b31-909c-b46845ed025e")
 		(property "Reference" "R9"
-			(at 336.55 181.61 90)
+			(at 326.39 182.88 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17895,7 +18028,7 @@
 			)
 		)
 		(property "Value" "220"
-			(at 336.55 184.15 90)
+			(at 326.39 185.42 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17905,7 +18038,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 336.804 187.706 90)
+			(at 326.644 188.976 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17916,7 +18049,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 336.55 186.69 0)
+			(at 326.39 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17927,7 +18060,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 336.55 186.69 0)
+			(at 326.39 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17938,7 +18071,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 336.55 186.69 0)
+			(at 326.39 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17949,7 +18082,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 336.55 186.69 0)
+			(at 326.39 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17960,7 +18093,7 @@
 			)
 		)
 		(property "Part Number" "RC0603FR-07220RL"
-			(at 336.55 186.69 0)
+			(at 326.39 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17971,7 +18104,7 @@
 			)
 		)
 		(property "Vendor URL" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-07220RL/727061"
-			(at 336.55 186.69 0)
+			(at 326.39 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17991,6 +18124,85 @@
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
 					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 123.19 167.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "062a96c2-0a3c-4fa0-800e-3b99e4f2e313")
+		(property "Reference" "#PWR0390"
+			(at 123.19 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 123.19 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.19 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 123.19 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8f96fbfe-aff3-4105-8984-286b2ca8d734")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "#PWR0390")
 					(unit 1)
 				)
 			)
@@ -18201,7 +18413,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 405.13 110.49 0)
+		(at 405.13 107.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18212,7 +18424,7 @@
 		(fields_autoplaced yes)
 		(uuid "0cc0c949-4447-4ec4-b0d1-22387dfd750c")
 		(property "Reference" "#PWR037"
-			(at 405.13 116.84 0)
+			(at 405.13 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18223,7 +18435,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 405.13 115.57 0)
+			(at 405.13 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18234,7 +18446,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 405.13 110.49 0)
+			(at 405.13 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18245,7 +18457,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 405.13 110.49 0)
+			(at 405.13 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18256,7 +18468,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 405.13 110.49 0)
+			(at 405.13 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18273,6 +18485,86 @@
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
 					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 248.92 175.26 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "104e4065-7f70-4593-8725-776bd3142f55")
+		(property "Reference" "#PWR0392"
+			(at 248.92 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 248.92 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 248.92 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 248.92 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ee899aaf-6a3c-4388-8cbf-bbd1bd4c25b7")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "#PWR0392")
 					(unit 1)
 				)
 			)
@@ -18990,6 +19282,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 123.19 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "208a7ffc-0315-4e7b-a0c3-fe8cde2aab2b")
+		(property "Reference" "#PWR0388"
+			(at 123.19 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 123.19 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.19 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 123.19 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c021c5f6-5f37-406c-9b0a-84dc798030ae")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "#PWR0388")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VBUS")
 		(at 349.25 104.14 0)
 		(unit 1)
@@ -19140,6 +19511,132 @@
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
 					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 245.11 171.45 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "26223dc0-ff7a-4b4b-8c96-74402aa0955d")
+		(property "Reference" "R165"
+			(at 242.57 170.1799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 242.57 172.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 244.094 171.704 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+			(at 245.11 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 245.11 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 245.11 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 245.11 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "RC0603FR-0710KL"
+			(at 245.11 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880"
+			(at 245.11 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a06e2e66-b80f-411f-96fc-673339d0cff0")
+		)
+		(pin "2"
+			(uuid "d7822fdc-11d0-4f60-a07a-179e33a16c77")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "R165")
 					(unit 1)
 				)
 			)
@@ -19477,6 +19974,132 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_US")
+		(at 123.19 176.53 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "34aed6c3-36f6-420a-bd3d-595b3c6e7471")
+		(property "Reference" "R163"
+			(at 120.65 175.2599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 120.65 177.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 122.174 176.784 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+			(at 123.19 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 123.19 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 123.19 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 123.19 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "RC0603FR-0710KL"
+			(at 123.19 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880"
+			(at 123.19 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "901c83cf-3554-4d1e-886d-8ceef7df6288")
+		)
+		(pin "2"
+			(uuid "253c9ce3-fc79-4d40-b719-c67e3b86c467")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "R163")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 102.87 52.07 0)
 		(unit 1)
@@ -19673,6 +20296,83 @@
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
 					(reference "#PWR062")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 322.58 187.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "40b57e1f-93c5-4a69-b7e9-842e5792ad98")
+		(property "Reference" "#PWR046"
+			(at 326.39 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 320.04 185.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 322.58 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 322.58 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 322.58 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3053d6d7-4f4c-4fed-8b5f-1c0a5f89fcad")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -20162,7 +20862,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 344.17 196.85 0)
+		(at 334.01 198.12 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -20173,7 +20873,7 @@
 		(dnp no)
 		(uuid "4cbf26b2-ff5c-48a5-a38c-26140427278b")
 		(property "Reference" "D6"
-			(at 344.17 191.77 0)
+			(at 334.01 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20183,7 +20883,7 @@
 			)
 		)
 		(property "Value" "BLUE"
-			(at 344.17 194.31 0)
+			(at 334.01 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20193,7 +20893,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
-			(at 344.17 196.85 0)
+			(at 334.01 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20204,7 +20904,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 344.17 196.85 0)
+			(at 334.01 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20215,7 +20915,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 344.17 196.85 0)
+			(at 334.01 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20226,7 +20926,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 344.17 196.85 0)
+			(at 334.01 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20237,7 +20937,7 @@
 			)
 		)
 		(property "Part Number" "LTST-C171TBKT"
-			(at 344.17 196.85 0)
+			(at 334.01 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20248,7 +20948,7 @@
 			)
 		)
 		(property "Vendor URL" "https://www.digikey.com/en/products/detail/liteon/LTST-C171TBKT/388528"
-			(at 344.17 196.85 0)
+			(at 334.01 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20378,7 +21078,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 336.55 196.85 90)
+		(at 326.39 198.12 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -20389,7 +21089,7 @@
 		(dnp no)
 		(uuid "4eb669b8-b801-41ef-b4af-6faadbb7c1fa")
 		(property "Reference" "R11"
-			(at 336.55 191.77 90)
+			(at 326.39 193.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20399,7 +21099,7 @@
 			)
 		)
 		(property "Value" "220"
-			(at 336.55 194.31 90)
+			(at 326.39 195.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20409,7 +21109,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 336.804 197.866 90)
+			(at 326.644 199.136 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20420,7 +21120,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 336.55 196.85 0)
+			(at 326.39 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20431,7 +21131,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 336.55 196.85 0)
+			(at 326.39 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20442,7 +21142,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 336.55 196.85 0)
+			(at 326.39 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20453,7 +21153,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 336.55 196.85 0)
+			(at 326.39 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20464,7 +21164,7 @@
 			)
 		)
 		(property "Part Number" "RC0603FR-07220RL"
-			(at 336.55 196.85 0)
+			(at 326.39 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20475,7 +21175,7 @@
 			)
 		)
 		(property "Vendor URL" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-07220RL/727061"
-			(at 336.55 196.85 0)
+			(at 326.39 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21176,6 +21876,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 322.58 198.12 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5b77d7b3-0d47-4d98-8ee4-1762884ce275")
+		(property "Reference" "#PWR052"
+			(at 326.39 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 320.04 195.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 322.58 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 322.58 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 322.58 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d344bbc3-1734-4c26-90f5-d542dc85edc2")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "#PWR052")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_US")
 		(at 349.25 121.92 0)
 		(mirror y)
@@ -21303,6 +22080,85 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 123.19 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5eabd10a-c55f-439f-9dde-8bf39ad14bb1")
+		(property "Reference" "#PWR0391"
+			(at 123.19 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 123.19 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.19 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 123.19 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "af4ce096-6324-48d5-b2c1-044822419e12")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "#PWR0391")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 303.53 125.73 0)
 		(unit 1)
 		(body_style 1)
@@ -21381,6 +22237,131 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_US")
+		(at 248.92 171.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "61cb1599-57bf-4751-9c16-463f5ed23d2a")
+		(property "Reference" "R164"
+			(at 251.46 170.1799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 251.46 172.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 249.936 171.704 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+			(at 248.92 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 248.92 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 248.92 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 248.92 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "RC0603FR-0710KL"
+			(at 248.92 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880"
+			(at 248.92 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f0608268-4717-4067-954c-7adffc59561a")
+		)
+		(pin "2"
+			(uuid "0bb135a6-9287-4e70-ad0b-d70652990210")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "R164")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3VA")
 		(at 119.38 58.42 0)
 		(unit 1)
@@ -21453,6 +22434,132 @@
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
 					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 123.19 163.83 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6457fc7e-6391-4595-b130-4e1a5a8fce9b")
+		(property "Reference" "R162"
+			(at 120.65 162.5599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 120.65 165.0999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 122.174 164.084 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+			(at 123.19 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 123.19 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 123.19 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 123.19 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "RC0603FR-0710KL"
+			(at 123.19 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880"
+			(at 123.19 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "83d335f2-8faf-4214-88fb-a10b61eb9921")
+		)
+		(pin "2"
+			(uuid "381b5600-1a20-47cc-823c-c21500ecf759")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "R162")
 					(unit 1)
 				)
 			)
@@ -21819,7 +22926,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 344.17 207.01 0)
+		(at 334.01 208.28 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -21830,7 +22937,7 @@
 		(dnp no)
 		(uuid "6ea20f80-c34f-4086-bb1b-0a04ebdc0c9d")
 		(property "Reference" "D8"
-			(at 344.17 201.93 0)
+			(at 334.01 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21840,7 +22947,7 @@
 			)
 		)
 		(property "Value" "GREEN"
-			(at 344.17 204.47 0)
+			(at 334.01 205.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21850,7 +22957,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
-			(at 344.17 207.01 0)
+			(at 334.01 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21861,7 +22968,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 344.17 207.01 0)
+			(at 334.01 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21872,7 +22979,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 344.17 207.01 0)
+			(at 334.01 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21883,7 +22990,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 344.17 207.01 0)
+			(at 334.01 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21894,7 +23001,7 @@
 			)
 		)
 		(property "Part Number" "LTST-C171KGKT"
-			(at 344.17 207.01 0)
+			(at 334.01 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21905,7 +23012,7 @@
 			)
 		)
 		(property "Vendor URL" "https://www.digikey.com/en/products/detail/liteon/LTST-C171KGKT/386799"
-			(at 344.17 207.01 0)
+			(at 334.01 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22011,7 +23118,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 405.13 102.87 0)
+		(at 322.58 208.28 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22019,9 +23126,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "732ada57-d9d8-4d1e-b81c-b9ec00208daa")
-		(property "Reference" "#PWR033"
-			(at 405.13 106.68 0)
+		(uuid "730d4d82-3d31-40dc-8f2a-013cf0bc99c0")
+		(property "Reference" "#PWR053"
+			(at 326.39 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22032,7 +23139,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 410.21 101.6 0)
+			(at 320.04 205.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22042,7 +23149,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 405.13 102.87 0)
+			(at 322.58 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22053,7 +23160,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 405.13 102.87 0)
+			(at 322.58 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22064,7 +23171,84 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 405.13 102.87 0)
+			(at 322.58 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "82454a95-adbc-4111-9910-2fed0ca6d4d6")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "#PWR053")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 405.13 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "732ada57-d9d8-4d1e-b81c-b9ec00208daa")
+		(property "Reference" "#PWR033"
+			(at 405.13 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 410.21 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 405.13 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 405.13 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 405.13 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22239,85 +23423,6 @@
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
 					(reference "#PWR028")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 347.98 217.17 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7c718a5f-082c-4057-b656-2159a81713aa")
-		(property "Reference" "#PWR058"
-			(at 354.33 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 352.425 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 347.98 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 347.98 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 347.98 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4b56336b-62f1-4a6a-b3a2-0cc0b254c594")
-		)
-		(instances
-			(project "stepping-stone"
-				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -24369,6 +25474,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 322.58 218.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8a121d93-8af3-41b4-80a0-1b4a09e1b1ef")
+		(property "Reference" "#PWR058"
+			(at 326.39 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 320.04 215.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 322.58 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 322.58 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 322.58 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f504ea80-d964-4a31-ab9d-d9871a357300")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "#PWR058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 401.32 160.02 0)
 		(unit 1)
@@ -24843,7 +26025,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 336.55 217.17 90)
+		(at 326.39 218.44 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -24853,7 +26035,7 @@
 		(dnp no)
 		(uuid "983ce483-5a79-48c7-9504-98c4a7f44fe1")
 		(property "Reference" "R15"
-			(at 336.55 212.09 90)
+			(at 326.39 213.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24863,7 +26045,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 336.55 214.63 90)
+			(at 326.39 215.9 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24873,7 +26055,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 336.804 216.154 90)
+			(at 326.644 217.424 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24884,7 +26066,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 336.55 217.17 0)
+			(at 326.39 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24895,7 +26077,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 336.55 217.17 0)
+			(at 326.39 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24906,7 +26088,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 336.55 217.17 0)
+			(at 326.39 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24917,7 +26099,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 336.55 217.17 0)
+			(at 326.39 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24928,7 +26110,7 @@
 			)
 		)
 		(property "Part Number" "CRCW06031K00FKEA"
-			(at 336.55 217.17 0)
+			(at 326.39 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24939,7 +26121,7 @@
 			)
 		)
 		(property "Vendor URL" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW06031K00FKEA/1174668"
-			(at 336.55 217.17 0)
+			(at 326.39 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24959,85 +26141,6 @@
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
 					(reference "R15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 347.98 207.01 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "99ad7922-3703-412c-ac49-22219c11b807")
-		(property "Reference" "#PWR053"
-			(at 354.33 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 352.425 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 347.98 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 347.98 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 347.98 207.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7c35c231-dea9-42cd-b8ae-20314d4fd46c")
-		)
-		(instances
-			(project "stepping-stone"
-				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -25401,6 +26504,132 @@
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
 					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 123.19 107.95 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a28fc320-112c-4094-9c48-b457bf0a0197")
+		(property "Reference" "R160"
+			(at 120.65 106.6799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 120.65 109.2199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 122.174 108.204 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+			(at 123.19 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 123.19 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 123.19 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 123.19 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "RC0603FR-0710KL"
+			(at 123.19 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880"
+			(at 123.19 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "993bf43a-d140-426b-ad94-25b2a1e2e1fe")
+		)
+		(pin "2"
+			(uuid "bb02be58-3e7c-4b62-87cb-a281bcc09b1a")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "R160")
 					(unit 1)
 				)
 			)
@@ -25792,85 +27021,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 347.98 186.69 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ae97f64b-6313-4bcf-86dc-214e4b3bff53")
-		(property "Reference" "#PWR046"
-			(at 354.33 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 352.425 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 347.98 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 347.98 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 347.98 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bd67f948-8c1f-4052-8359-5a72311d06ca")
-		)
-		(instances
-			(project "stepping-stone"
-				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR046")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 132.08 63.5 0)
 		(unit 1)
@@ -26120,7 +27270,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 344.17 217.17 0)
+		(at 334.01 218.44 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -26131,7 +27281,7 @@
 		(dnp no)
 		(uuid "b3e800c5-9733-45dd-9dde-07bf5850e29e")
 		(property "Reference" "D9"
-			(at 344.17 212.09 0)
+			(at 334.01 213.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26141,7 +27291,7 @@
 			)
 		)
 		(property "Value" "YELLOW"
-			(at 344.17 214.63 0)
+			(at 334.01 215.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26151,7 +27301,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
-			(at 344.17 217.17 0)
+			(at 334.01 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26162,7 +27312,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 344.17 217.17 0)
+			(at 334.01 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26173,7 +27323,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 344.17 217.17 0)
+			(at 334.01 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26184,7 +27334,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 344.17 217.17 0)
+			(at 334.01 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26195,7 +27345,7 @@
 			)
 		)
 		(property "Part Number" "LTST-C170YKT"
-			(at 344.17 217.17 0)
+			(at 334.01 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26206,7 +27356,7 @@
 			)
 		)
 		(property "Vendor URL" "https://www.digikey.com/en/products/detail/liteon/LTST-C170YKT/269222"
-			(at 344.17 217.17 0)
+			(at 334.01 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26555,6 +27705,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 386.08 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bb7d107e-853d-4d80-a247-a7fde37226ad")
+		(property "Reference" "#PWR0287"
+			(at 386.08 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 386.08 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 386.08 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 386.08 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 386.08 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b3789a8f-3bf3-40bc-acc1-80e086549a2a")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "#PWR0287")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:Crystal_GND24")
 		(at 341.63 73.66 0)
 		(unit 1)
@@ -26887,6 +28116,86 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 238.76 114.3 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c39e5812-9a02-48be-8f97-3a1c9839b603")
+		(property "Reference" "#PWR0389"
+			(at 238.76 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 238.76 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 238.76 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 238.76 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0429e6c0-b7ac-4905-8856-869efcfd6987")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "#PWR0389")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 334.01 76.2 0)
 		(unit 1)
@@ -27090,7 +28399,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 389.89 106.68 90)
+		(at 389.89 104.14 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27101,7 +28410,7 @@
 		(fields_autoplaced yes)
 		(uuid "c5b7d98c-820b-4897-b0f4-d98e7153d3f9")
 		(property "Reference" "R2"
-			(at 389.89 100.33 90)
+			(at 389.89 97.79 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27111,7 +28420,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 389.89 102.87 90)
+			(at 389.89 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27121,7 +28430,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 390.144 105.664 90)
+			(at 390.144 103.124 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27132,7 +28441,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 389.89 106.68 0)
+			(at 389.89 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27143,7 +28452,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 389.89 106.68 0)
+			(at 389.89 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27154,7 +28463,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 389.89 106.68 0)
+			(at 389.89 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27165,7 +28474,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 389.89 106.68 0)
+			(at 389.89 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27176,7 +28485,7 @@
 			)
 		)
 		(property "Part Number" "RC0603FR-0710KL"
-			(at 389.89 106.68 0)
+			(at 389.89 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27187,7 +28496,7 @@
 			)
 		)
 		(property "Vendor URL" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880"
-			(at 389.89 106.68 0)
+			(at 389.89 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27214,7 +28523,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 336.55 207.01 90)
+		(at 326.39 208.28 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27224,7 +28533,7 @@
 		(dnp no)
 		(uuid "c846154e-f5d7-4f0b-b683-502e6fd8be24")
 		(property "Reference" "R12"
-			(at 336.55 201.93 90)
+			(at 326.39 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27234,7 +28543,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 336.55 204.47 90)
+			(at 326.39 205.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27244,7 +28553,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 336.804 205.994 90)
+			(at 326.644 207.264 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27255,7 +28564,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 336.55 207.01 0)
+			(at 326.39 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27266,7 +28575,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 336.55 207.01 0)
+			(at 326.39 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27277,7 +28586,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 336.55 207.01 0)
+			(at 326.39 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27288,7 +28597,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 336.55 207.01 0)
+			(at 326.39 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27299,7 +28608,7 @@
 			)
 		)
 		(property "Part Number" "CRCW06031K00FKEA"
-			(at 336.55 207.01 0)
+			(at 326.39 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27310,7 +28619,7 @@
 			)
 		)
 		(property "Vendor URL" "https://www.digikey.com/en/products/detail/vishay-dale/CRCW06031K00FKEA/1174668"
-			(at 336.55 207.01 0)
+			(at 326.39 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27586,8 +28895,111 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:SMAJ28A")
+		(at 386.08 107.95 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cbb11bf7-4262-4ba3-a82a-bd004ab71ca1")
+		(property "Reference" "D58"
+			(at 383.54 106.68 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "ESD9B3"
+			(at 383.54 109.22 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-923"
+			(at 381 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/esd9x3.3st5g-d.pdf"
+			(at 386.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10.4V Clamp 9.8A (8/20µs) Ipp Tvs Diode Surface Mount SOD-923"
+			(at 386.08 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "ESD9B3.3ST5G"
+			(at 386.08 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/onsemi/ESD9B3-3ST5G/1973669"
+			(at 386.08 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "abcab09b-2e17-4852-a320-41b2c66c590a")
+		)
+		(pin "2"
+			(uuid "4bc5c55b-31d7-4511-8c15-844e69fc78b3")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "D58")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_DPDT_x2")
-		(at 398.78 106.68 0)
+		(at 398.78 104.14 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -27598,7 +29010,7 @@
 		(dnp no)
 		(uuid "d2b0d2f5-df8e-4c64-bcec-616b30c03136")
 		(property "Reference" "SW2"
-			(at 398.78 97.79 0)
+			(at 398.78 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27608,7 +29020,7 @@
 			)
 		)
 		(property "Value" "SW_DPDT_x2"
-			(at 398.78 100.33 0)
+			(at 398.78 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27618,7 +29030,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_THT:SW_CK_JS202011CQN_DPDT_Straight"
-			(at 398.78 106.68 0)
+			(at 398.78 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27629,7 +29041,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 398.78 106.68 0)
+			(at 398.78 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27640,7 +29052,7 @@
 			)
 		)
 		(property "Description" "Switch, dual pole double throw, separate symbols"
-			(at 398.78 106.68 0)
+			(at 398.78 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27651,7 +29063,7 @@
 			)
 		)
 		(property "Part Number" "JS202011CQN"
-			(at 398.78 106.68 0)
+			(at 398.78 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27662,7 +29074,7 @@
 			)
 		)
 		(property "Vendor URL" "https://www.digikey.com/en/products/detail/littelfuse-c-k/JS202011CQN/1640097?s=N4IgTCBcDaIFIGUwAYUEY0GECKA5EAugL5A"
-			(at 398.78 106.68 0)
+			(at 398.78 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27694,85 +29106,6 @@
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
 					(reference "SW2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 347.98 196.85 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d3669c2c-93c6-4844-b1cc-3707c386f3e3")
-		(property "Reference" "#PWR052"
-			(at 354.33 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 352.425 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 347.98 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 347.98 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 347.98 196.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d13c5045-7620-43e5-befb-0fbcba30eca7")
-		)
-		(instances
-			(project "stepping-stone"
-				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
-					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -27973,6 +29306,131 @@
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
 					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_US")
+		(at 238.76 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "da2b5011-fff2-4bfa-b736-e6caed3c28df")
+		(property "Reference" "R161"
+			(at 241.3 109.2199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 241.3 111.7599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 239.776 110.744 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+			(at 238.76 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 238.76 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 238.76 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 238.76 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "RC0603FR-0710KL"
+			(at 238.76 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-0710KL/726880"
+			(at 238.76 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4f363985-ac6d-41b1-816c-8f0f63ef09b0")
+		)
+		(pin "2"
+			(uuid "413f676a-c245-4344-b364-1efb06cbef25")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "R161")
 					(unit 1)
 				)
 			)
@@ -29418,6 +30876,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 245.11 175.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "efe399a1-02fa-4ccb-9027-0686bfdadd31")
+		(property "Reference" "#PWR0393"
+			(at 245.11 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 245.11 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 245.11 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.11 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 245.11 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3d5ff4fc-7e50-4c37-a36e-432d9a370d3e")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/d2f9d032-a5e5-45d0-b37f-4be86e3babb1"
+					(reference "#PWR0393")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3VA")
 		(at 231.14 45.72 0)
 		(unit 1)
@@ -29574,7 +31111,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 344.17 186.69 0)
+		(at 334.01 187.96 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -29585,7 +31122,7 @@
 		(dnp no)
 		(uuid "fb8168f9-ffe5-4842-8e9a-9e7623e35709")
 		(property "Reference" "D3"
-			(at 344.17 181.61 0)
+			(at 334.01 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29595,7 +31132,7 @@
 			)
 		)
 		(property "Value" "BLUE"
-			(at 344.17 184.15 0)
+			(at 334.01 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29605,7 +31142,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_0805_2012Metric"
-			(at 344.17 186.69 0)
+			(at 334.01 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29616,7 +31153,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 344.17 186.69 0)
+			(at 334.01 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29627,7 +31164,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 344.17 186.69 0)
+			(at 334.01 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29638,7 +31175,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 344.17 186.69 0)
+			(at 334.01 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29649,7 +31186,7 @@
 			)
 		)
 		(property "Part Number" "LTST-C171TBKT"
-			(at 344.17 186.69 0)
+			(at 334.01 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29660,7 +31197,7 @@
 			)
 		)
 		(property "Vendor URL" "https://www.digikey.com/en/products/detail/liteon/LTST-C171TBKT/388528"
-			(at 344.17 186.69 0)
+			(at 334.01 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

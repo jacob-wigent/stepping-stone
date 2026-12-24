@@ -1597,12 +1597,6 @@
 		(uuid "26c49fd4-86ef-4b77-92e4-b7351cfbcff7")
 	)
 	(junction
-		(at 190.5 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4ca68969-20c6-4555-9005-c17119928bee")
-	)
-	(junction
 		(at 176.53 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1627,10 +1621,10 @@
 		(uuid "94edd1a4-5dcd-48e9-a420-3245364c2f16")
 	)
 	(junction
-		(at 120.65 93.98)
+		(at 190.5 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a41ce8e7-5086-46a3-98ad-4325e539d0f3")
+		(uuid "9f9c1a45-7b99-4e41-bfac-a65f2cde2825")
 	)
 	(junction
 		(at 101.6 101.6)
@@ -1649,6 +1643,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d9e7bb6c-dd71-46ca-a16d-0f2b08889e01")
+	)
+	(junction
+		(at 120.65 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f48c1cc0-8201-426f-8571-5282d26fa8b2")
 	)
 	(wire
 		(pts
@@ -1702,7 +1702,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 93.98) (xy 132.08 93.98)
+			(xy 106.68 93.98) (xy 120.65 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1792,16 +1792,6 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 93.98) (xy 120.65 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c8c89c4-4c52-420a-ad90-bf5877851773")
-	)
-	(wire
-		(pts
 			(xy 101.6 78.74) (xy 101.6 81.28)
 		)
 		(stroke
@@ -1809,6 +1799,26 @@
 			(type default)
 		)
 		(uuid "6caff62d-aa37-4ae9-827b-0af8b662ef6c")
+	)
+	(wire
+		(pts
+			(xy 120.65 93.98) (xy 132.08 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "700e3399-4a40-49d9-bc5c-ff2bb0a01338")
+	)
+	(wire
+		(pts
+			(xy 190.5 93.98) (xy 201.93 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c7710e9-a445-4984-b37e-5e337f36c50b")
 	)
 	(wire
 		(pts
@@ -1899,16 +1909,6 @@
 			(type default)
 		)
 		(uuid "d2f6b03d-71b5-4b23-a6a4-ae0db8904f7b")
-	)
-	(wire
-		(pts
-			(xy 190.5 93.98) (xy 201.93 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d917802d-d824-4329-9990-f2ebcb1aa7b2")
 	)
 	(wire
 		(pts
@@ -2497,110 +2497,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Polyfuse")
-		(at 171.45 85.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "20cc9bca-cc50-4211-ad4f-8f6180e621be")
-		(property "Reference" "F11"
-			(at 168.91 83.8199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "2A Trip"
-			(at 168.91 86.3599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Fuse:Fuse_2920_7451Metric"
-			(at 172.72 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.belfuse.com/media/datasheets/products/circuit-protection/ds-cp-0zcf-series.pdf"
-			(at 171.45 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
-			(at 171.45 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "0ZCF0100AF2A"
-			(at 171.45 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Vendor URL" "https://www.digikey.com/en/products/detail/bel-fuse-inc/0ZCF0100AF2A/6210541?s=N4IgjCBcoGwJxVAYygMwIYBsDOBTANCAPZQDaIALAAxwDMdIAuoQA4AuUIAymwE4CWAOwDmIAL6EYADlqIQKSBhwFiZcADoArAAIAgiEJgtO-YQBMepqw6QQAVUH82AeVQBZXOmwBXXrnGSUjByCkp4hCSQ5GaaAOwwFGZWIOycPAIi4mJiQA"
-			(at 171.45 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7663bed8-7555-4507-8508-f6b2859b8afc")
-		)
-		(pin "2"
-			(uuid "9c01e037-f55a-44f3-a18a-b2600a84c6c0")
-		)
-		(instances
-			(project "stepping-stone"
-				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/ff4396a7-04c6-4125-b168-7271060ebda6"
-					(reference "F11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 190.5 101.6 0)
 		(unit 1)
@@ -2759,6 +2655,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 190.5 97.79 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2b33d077-f0fe-4e84-be27-c05abaf90894")
+		(property "Reference" "D16"
+			(at 193.04 96.5199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "24V"
+			(at 193.04 99.0599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMB"
+			(at 190.5 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+			(at 190.5 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 190.5 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "SMBJ24CA"
+			(at 190.5 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/littelfuse-inc/SMBJ24CA/285996?s=N4IgjCBcoOwGwWiAxlAZgQwDYGcCmANCAPZQDa4ArJWAJwwhFiUBMcAzA063ABzuMqNfoOY1acQXBgAGGOxmjKtFgBYuVFatpLKvMC136B3PXEncEMykoSUNzO71EJVYB67ogAukQAOAC5QIADKAQBOAJYAdgDmIAC%2BTPICSKiQmLiEJOQgLJQcYBBE%2BbwsbIKlvHCGJXAy1rV5CAY6dfmqTWwsMOqVHKxtzapuJnkpfSUwNOaV8DK0Yz0I7Esw8CNzvNTFedUIQyy8MBKKJby09Ie0YDK3lTdgHA-uk3mLqryqD4u0NkQKAwXQQKFjsaQgmQKOD-EAKVRwVRnEB8UaCXhQ9hFKTbOS7dYsGQWEDrY6w-jmWHTFRHdGXY5SGBPbaCdZY7SCWiqSgyJrSZnfIhlajUVmU55ES70Zy%2BECBYJhKJxRIJBJAA"
+			(at 190.5 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5d354e1e-ec94-48ab-baa1-b27fc6b81004")
+		)
+		(pin "1"
+			(uuid "260b44b6-8f87-46ce-9394-0970715deccf")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/ff4396a7-04c6-4125-b168-7271060ebda6"
+					(reference "D16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 120.65 101.6 0)
 		(unit 1)
@@ -2859,7 +2859,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "2A Trip"
+		(property "Value" "750mA"
 			(at 99.06 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2904,7 +2904,7 @@
 				)
 			)
 		)
-		(property "Part Number" "0ZCF0100AF2A"
+		(property "Part Number" "0ZCF0075AF2C"
 			(at 101.6 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -2915,7 +2915,7 @@
 				)
 			)
 		)
-		(property "Vendor URL" "https://www.digikey.com/en/products/detail/bel-fuse-inc/0ZCF0100AF2A/6210541?s=N4IgjCBcoGwJxVAYygMwIYBsDOBTANCAPZQDaIALAAxwDMdIAuoQA4AuUIAymwE4CWAOwDmIAL6EYADlqIQKSBhwFiZcADoArAAIAgiEJgtO-YQBMepqw6QQAVUH82AeVQBZXOmwBXXrnGSUjByCkp4hCSQ5GaaAOwwFGZWIOycPAIi4mJiQA"
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/bel-fuse-inc/0ZCF0075AF2C/4156294?s=N4IgjCBcoGwBwGYqgA4BcogKoDsCWaA8gGYCyApgIYDOArgE7kgA0ItmAgiyALZ46YwAOgCs3HpQAeg0SAC%2BreDGQgAxlGKUANtXKsA9lADaIAEwiA7DAAsp7qYsiYMMa1NwrCC-YCcfsN6sCAAM1nDh3HC2cD7cPsGmXnEiPh4gALqs6JgAymj0-ADm8nJyQA"
 			(at 101.6 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3279,6 +3279,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 120.65 97.79 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "58b85d3c-4959-4efa-af70-76db04f75f89")
+		(property "Reference" "D78"
+			(at 123.19 96.5199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "24V"
+			(at 123.19 99.0599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMB"
+			(at 120.65 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+			(at 120.65 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 120.65 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "SMBJ24CA"
+			(at 120.65 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/littelfuse-inc/SMBJ24CA/285996?s=N4IgjCBcoOwGwWiAxlAZgQwDYGcCmANCAPZQDa4ArJWAJwwhFiUBMcAzA063ABzuMqNfoOY1acQXBgAGGOxmjKtFgBYuVFatpLKvMC136B3PXEncEMykoSUNzO71EJVYB67ogAukQAOAC5QIADKAQBOAJYAdgDmIAC%2BTPICSKiQmLiEJOQgLJQcYBBE%2BbwsbIKlvHCGJXAy1rV5CAY6dfmqTWwsMOqVHKxtzapuJnkpfSUwNOaV8DK0Yz0I7Esw8CNzvNTFedUIQyy8MBKKJby09Ie0YDK3lTdgHA-uk3mLqryqD4u0NkQKAwXQQKFjsaQgmQKOD-EAKVRwVRnEB8UaCXhQ9hFKTbOS7dYsGQWEDrY6w-jmWHTFRHdGXY5SGBPbaCdZY7SCWiqSgyJrSZnfIhlajUVmU55ES70Zy%2BECBYJhKJxRIJBJAA"
+			(at 120.65 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ec23d1a0-052c-4eb3-a915-abdd19cd6050")
+		)
+		(pin "1"
+			(uuid "5c7d85f2-7d2f-411e-8ab7-020bc15042a6")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/ff4396a7-04c6-4125-b168-7271060ebda6"
+					(reference "D78")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D_Schottky")
 		(at 106.68 97.79 270)
 		(unit 1)
@@ -3565,6 +3669,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Polyfuse")
+		(at 171.45 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "92b4bd02-4270-453e-aedc-ff3953e4b275")
+		(property "Reference" "F11"
+			(at 168.91 83.8199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "750mA"
+			(at 168.91 86.3599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_2920_7451Metric"
+			(at 172.72 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.belfuse.com/media/datasheets/products/circuit-protection/ds-cp-0zcf-series.pdf"
+			(at 171.45 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
+			(at 171.45 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "0ZCF0075AF2C"
+			(at 171.45 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/bel-fuse-inc/0ZCF0075AF2C/4156294?s=N4IgjCBcoGwBwGYqgA4BcogKoDsCWaA8gGYCyApgIYDOArgE7kgA0ItmAgiyALZ46YwAOgCs3HpQAeg0SAC%2BreDGQgAxlGKUANtXKsA9lADaIAEwiA7DAAsp7qYsiYMMa1NwrCC-YCcfsN6sCAAM1nDh3HC2cD7cPsGmXnEiPh4gALqs6JgAymj0-ADm8nJyQA"
+			(at 171.45 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "11e40eee-2b46-4114-b332-2d5cce8e0b7c")
+		)
+		(pin "2"
+			(uuid "e64c9cd7-acf5-4824-989c-b7fcc1c7dfb0")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/ff4396a7-04c6-4125-b168-7271060ebda6"
+					(reference "F11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 201.93 101.6 0)
 		(unit 1)
@@ -3825,110 +4033,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_TVS")
-		(at 120.65 97.79 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ca5d1294-1496-4dc1-8f19-febe06c1c049")
-		(property "Reference" "D78"
-			(at 123.19 96.5199 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "28.5V"
-			(at 123.19 99.0599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMB"
-			(at 120.65 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diodes-1ksmb-datasheet?assetguid=c89cc12b-4543-4d72-aead-26a7a674ab87"
-			(at 120.65 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 120.65 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "1KSMB30CA"
-			(at 120.65 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Vendor URL" "https://www.digikey.com/en/products/detail/littelfuse-inc/1KSMB30CA/2024004"
-			(at 120.65 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "1e04391d-b9a8-4f72-b6d0-943bb09a4005")
-		)
-		(pin "1"
-			(uuid "0be3f55e-c721-48a2-8ff0-6fd93541419c")
-		)
-		(instances
-			(project "stepping-stone"
-				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/ff4396a7-04c6-4125-b168-7271060ebda6"
-					(reference "D78")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Transistor_FET:Q_NMOS_GSD")
 		(at 168.91 109.22 0)
 		(unit 1)
@@ -4156,110 +4260,6 @@
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/ff4396a7-04c6-4125-b168-7271060ebda6"
 					(reference "R158")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_TVS")
-		(at 190.5 97.79 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f4435e2b-37c2-4155-aaca-9204f61cc362")
-		(property "Reference" "D80"
-			(at 193.04 96.5199 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "28.5V"
-			(at 193.04 99.0599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMB"
-			(at 190.5 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diodes-1ksmb-datasheet?assetguid=c89cc12b-4543-4d72-aead-26a7a674ab87"
-			(at 190.5 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 190.5 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "1KSMB30CA"
-			(at 190.5 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Vendor URL" "https://www.digikey.com/en/products/detail/littelfuse-inc/1KSMB30CA/2024004"
-			(at 190.5 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "abe41c26-65e7-477d-b68e-139c4f74b1bf")
-		)
-		(pin "1"
-			(uuid "e21cd4e2-95c5-46f3-910a-9d3a2e18d378")
-		)
-		(instances
-			(project "stepping-stone"
-				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/ff4396a7-04c6-4125-b168-7271060ebda6"
-					(reference "D80")
 					(unit 1)
 				)
 			)

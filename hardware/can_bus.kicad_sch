@@ -29635,7 +29635,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 68.58 109.22 0)
 			(hide yes)
 			(show_name no)

@@ -688,161 +688,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Unpolarized capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "C_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C_Small"
 			(pin_numbers
 				(hide yes)
@@ -2554,7 +2399,7 @@
 		(at 149.86 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "42309691-17c3-4832-81ed-50278e690e96")
+		(uuid "3837d040-1cf8-4ae9-9c44-60e65f3b1a77")
 	)
 	(junction
 		(at 107.95 102.87)
@@ -2579,6 +2424,16 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c35cdb4e-a543-4cb3-9926-6788181a5f29")
+	)
+	(wire
+		(pts
+			(xy 149.86 87.63) (xy 149.86 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e6c656a-d4fb-4b8a-a1c3-42b8c5ff0b47")
 	)
 	(wire
 		(pts
@@ -2682,6 +2537,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 93.98) (xy 149.86 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fdd0b12-fdce-4d20-b5c1-5403663e0620")
+	)
+	(wire
+		(pts
 			(xy 125.73 95.25) (xy 125.73 93.98)
 		)
 		(stroke
@@ -2699,6 +2564,16 @@
 			(type default)
 		)
 		(uuid "8cfc45e5-f977-439b-9ff8-9c18dd7968c6")
+	)
+	(wire
+		(pts
+			(xy 149.86 87.63) (xy 167.64 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94f58d2d-4933-4e6a-ae1b-710c057b8d84")
 	)
 	(wire
 		(pts
@@ -2769,16 +2644,6 @@
 			(type default)
 		)
 		(uuid "da1ac77c-813d-4a5c-9048-9b4c062bd94d")
-	)
-	(wire
-		(pts
-			(xy 149.86 87.63) (xy 167.64 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc0b9a57-ce62-470d-9586-50113bfc0b9d")
 	)
 	(wire
 		(pts
@@ -3872,8 +3737,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "Device:C_Small")
 		(at 149.86 91.44 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3881,41 +3747,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "97660335-9f59-4240-ad5b-3573c2b04cd6")
+		(uuid "8e4652d2-6436-4550-a168-f0b09889b988")
 		(property "Reference" "C31"
-			(at 153.035 90.1699 0)
+			(at 152.4 90.1762 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "4.7uF, 16V"
-			(at 153.035 92.7099 0)
+		(property "Value" "1uF"
+			(at 152.4 92.7162 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 150.8252 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/658/CL31B475KBHNFNE_Spec.pdf"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 149.86 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3926,7 +3781,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Datasheet" ""
 			(at 149.86 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3937,7 +3792,7 @@
 				)
 			)
 		)
-		(property "Part Number" "GCM21BR71C475KA73L"
+		(property "Description" "Unpolarized capacitor, small symbol"
 			(at 149.86 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3948,7 +3803,7 @@
 				)
 			)
 		)
-		(property "Vendor URL" "https://www.digikey.com/en/products/detail/murata-electronics/GCM21BR71C475KA73L/2075311"
+		(property "Part Number" "GCM188R71E105KA64D"
 			(at 149.86 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3959,7 +3814,7 @@
 				)
 			)
 		)
-		(property "Sim.Device" ""
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/murata-electronics/GCM188R71E105KA64D/4903956"
 			(at 149.86 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3969,23 +3824,12 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Sim.Pins" ""
-			(at 149.86 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dc4daa1e-7191-440d-9d93-c0ce4baba329")
 		)
 		(pin "2"
-			(uuid "fd2c52ca-8c13-400a-ac6e-8f36feae6789")
+			(uuid "068d4864-921f-4554-a1fe-0663ba973d70")
+		)
+		(pin "1"
+			(uuid "34a1bc62-10c7-4d31-a3ae-49844c414ac7")
 		)
 		(instances
 			(project "stepping-stone"

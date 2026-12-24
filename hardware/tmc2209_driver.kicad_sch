@@ -2965,12 +2965,6 @@
 		(uuid "84ccc319-6abd-4a15-b507-479f2e17030e")
 	)
 	(junction
-		(at 127 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "86e75245-156b-4351-bacb-d54783f36810")
-	)
-	(junction
 		(at 80.01 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2993,6 +2987,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b0d921a6-9789-4709-b53d-6b9f43775913")
+	)
+	(junction
+		(at 127 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b2ee388c-fc2a-4bb0-ad9c-078418d462ef")
 	)
 	(junction
 		(at 80.01 90.17)
@@ -3314,16 +3314,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 72.39) (xy 138.43 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "684b70f0-7b53-4c58-8f87-eac68d1df314")
-	)
-	(wire
-		(pts
 			(xy 148.59 78.74) (xy 148.59 80.01)
 		)
 		(stroke
@@ -3471,6 +3461,16 @@
 			(type default)
 		)
 		(uuid "b33ff934-9753-40e2-92ff-e0e96011e705")
+	)
+	(wire
+		(pts
+			(xy 127 72.39) (xy 138.43 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b47705b5-dd17-4dcf-945d-d7f5eeff9d3e")
 	)
 	(wire
 		(pts
@@ -28744,6 +28744,122 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_TVS")
+		(at 127 76.2 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "733deec4-0694-4a6e-8935-6ac78ab3a236")
+		(property "Reference" "D32"
+			(at 129.54 74.9299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "24V"
+			(at 129.54 77.4699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMB"
+			(at 127 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
+			(at 127 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 127 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "SMBJ24CA"
+			(at 127 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/littelfuse-inc/SMBJ24CA/285996?s=N4IgjCBcoOwGwWiAxlAZgQwDYGcCmANCAPZQDa4ArJWAJwwhFiUBMcAzA063ABzuMqNfoOY1acQXBgAGGOxmjKtFgBYuVFatpLKvMC136B3PXEncEMykoSUNzO71EJVYB67ogAukQAOAC5QIADKAQBOAJYAdgDmIAC%2BTPICSKiQmLiEJOQgLJQcYBBE%2BbwsbIKlvHCGJXAy1rV5CAY6dfmqTWwsMOqVHKxtzapuJnkpfSUwNOaV8DK0Yz0I7Esw8CNzvNTFedUIQyy8MBKKJby09Ie0YDK3lTdgHA-uk3mLqryqD4u0NkQKAwXQQKFjsaQgmQKOD-EAKVRwVRnEB8UaCXhQ9hFKTbOS7dYsGQWEDrY6w-jmWHTFRHdGXY5SGBPbaCdZY7SCWiqSgyJrSZnfIhlajUVmU55ES70Zy%2BECBYJhKJxRIJBJAA"
+			(at 127 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "33ea2f35-5f53-4e95-9476-5ffbc1ab3242")
+		)
+		(pin "1"
+			(uuid "37f2fde0-1ab5-4f50-af81-6207064d6989")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/509ab3d5-28d2-4708-8ccf-fdefd88fdf08"
+					(reference "D42")
+					(unit 1)
+				)
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/95124460-587b-413e-96f3-de4378f0b1ce"
+					(reference "D37")
+					(unit 1)
+				)
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/ac651d86-039a-41e0-98dc-6df0515c0885"
+					(reference "D32")
+					(unit 1)
+				)
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/fbea56a2-7dcc-40ca-b4f2-72792730cd5f"
+					(reference "D47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 134.62 135.89 0)
 		(unit 1)
@@ -29650,122 +29766,6 @@
 				)
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/fbea56a2-7dcc-40ca-b4f2-72792730cd5f"
 					(reference "R85")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_TVS")
-		(at 127 76.2 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9a2e5ed3-f7ba-4da3-9c87-55c81b0533e4")
-		(property "Reference" "D32"
-			(at 129.54 74.9299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "28.5V"
-			(at 129.54 77.4699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMB"
-			(at 127 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diodes-1ksmb-datasheet?assetguid=c89cc12b-4543-4d72-aead-26a7a674ab87"
-			(at 127 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
-			(at 127 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "1KSMB30CA"
-			(at 127 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Vendor URL" "https://www.digikey.com/en/products/detail/littelfuse-inc/1KSMB30CA/2024004"
-			(at 127 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "0467603a-7b75-4395-983e-1c09dc04243e")
-		)
-		(pin "1"
-			(uuid "4c53e1d8-6456-43c1-adc8-c4eb452b4de1")
-		)
-		(instances
-			(project "stepping-stone"
-				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/509ab3d5-28d2-4708-8ccf-fdefd88fdf08"
-					(reference "D42")
-					(unit 1)
-				)
-				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/95124460-587b-413e-96f3-de4378f0b1ce"
-					(reference "D37")
-					(unit 1)
-				)
-				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/ac651d86-039a-41e0-98dc-6df0515c0885"
-					(reference "D32")
-					(unit 1)
-				)
-				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/fbea56a2-7dcc-40ca-b4f2-72792730cd5f"
-					(reference "D47")
 					(unit 1)
 				)
 			)

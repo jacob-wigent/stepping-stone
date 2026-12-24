@@ -6233,7 +6233,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "28.5V"
+		(property "Value" "24V"
 			(at 129.54 124.4599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6255,7 +6255,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diodes-1ksmb-datasheet?assetguid=c89cc12b-4543-4d72-aead-26a7a674ab87"
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/tvs-diodes-smbj-series-datasheet?assetguid=ba555e99-a12d-4f72-a0b6-86b06c67171e"
 			(at 127 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -6277,7 +6277,7 @@
 				)
 			)
 		)
-		(property "Part Number" "1KSMB30CA"
+		(property "Part Number" "SMBJ24CA"
 			(at 127 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -6288,7 +6288,7 @@
 				)
 			)
 		)
-		(property "Vendor URL" "https://www.digikey.com/en/products/detail/littelfuse-inc/1KSMB30CA/2024004"
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/littelfuse-inc/SMBJ24CA/285996?s=N4IgjCBcoOwGwWiAxlAZgQwDYGcCmANCAPZQDa4ArJWAJwwhFiUBMcAzA063ABzuMqNfoOY1acQXBgAGGOxmjKtFgBYuVFatpLKvMC136B3PXEncEMykoSUNzO71EJVYB67ogAukQAOAC5QIADKAQBOAJYAdgDmIAC%2BTPICSKiQmLiEJOQgLJQcYBBE%2BbwsbIKlvHCGJXAy1rV5CAY6dfmqTWwsMOqVHKxtzapuJnkpfSUwNOaV8DK0Yz0I7Esw8CNzvNTFedUIQyy8MBKKJby09Ie0YDK3lTdgHA-uk3mLqryqD4u0NkQKAwXQQKFjsaQgmQKOD-EAKVRwVRnEB8UaCXhQ9hFKTbOS7dYsGQWEDrY6w-jmWHTFRHdGXY5SGBPbaCdZY7SCWiqSgyJrSZnfIhlajUVmU55ES70Zy%2BECBYJhKJxRIJBJAA"
 			(at 127 123.19 0)
 			(hide yes)
 			(show_name no)

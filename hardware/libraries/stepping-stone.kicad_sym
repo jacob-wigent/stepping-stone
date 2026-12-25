@@ -3152,7 +3152,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr51610.pdf?ts=1708678595808&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FLMR51610"
+		(property "Datasheet" "Datasheet https://www.ti.com/lit/ds/symlink/lmr51610.pdf?ts=1708678595808&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FLMR51610 0 0 Center Center 0 0"
 			(at 0 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)

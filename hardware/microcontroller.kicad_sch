@@ -6587,6 +6587,17 @@
 		)
 		(uuid "dfd6b971-5640-424a-9b4f-48ad587c408b")
 	)
+	(text "PASS THROUGH\nDO NOT USE IN FIRMWARE"
+		(exclude_from_sim no)
+		(at 213.36 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e47bd36e-38eb-403d-b935-9b44bce9f4c2")
+	)
 	(text "Programming/System"
 		(exclude_from_sim no)
 		(at 374.65 58.42 0)
@@ -6977,10 +6988,6 @@
 	(no_connect
 		(at 210.82 127)
 		(uuid "729a9c88-167f-4ede-a0d2-09059c6b0a15")
-	)
-	(no_connect
-		(at 210.82 114.3)
-		(uuid "72a73c52-bc6e-472a-8a82-afd1b7c7a7c2")
 	)
 	(no_connect
 		(at 388.62 152.4)
@@ -9425,6 +9432,16 @@
 			(type default)
 		)
 		(uuid "f4b9df82-21f2-4384-9332-857ee9e25739")
+	)
+	(wire
+		(pts
+			(xy 210.82 114.3) (xy 223.52 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4d653e5-e081-444d-9a37-9f3e37ea5152")
 	)
 	(wire
 		(pts
@@ -16575,6 +16592,16 @@
 			(justify left bottom)
 		)
 		(uuid "f166101a-cd6c-4674-bec5-9697ff2f0ad5")
+	)
+	(label "NRST"
+		(at 223.52 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f4942d33-e5b0-4f3d-8863-5a8df951d602")
 	)
 	(label "USER_BTN_3"
 		(at 392.43 181.61 0)

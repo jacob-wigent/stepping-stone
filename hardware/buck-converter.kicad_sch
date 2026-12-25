@@ -2132,7 +2132,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr51610.pdf?ts=1708678595808&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FLMR51610"
+			(property "Datasheet" "Datasheet https://www.ti.com/lit/ds/symlink/lmr51610.pdf?ts=1708678595808&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FLMR51610 0 0 Center Center 0 0"
 				(at 0 20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5721,7 +5721,7 @@
 				)
 			)
 		)
-		(property "Value" "LMR51625XDDCR"
+		(property "Value" "LMR516xx"
 			(at 138.43 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5742,7 +5742,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr51610.pdf?ts=1708678595808&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FLMR51610"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr51625.pdf?ts=1742888310253&ref_url=https%253A%252F%252Fwww.ti.com%252Fsitesearch%252Fen-us%252Fdocs%252Funiversalsearch.tsp%253FlangPref%253Den-US%2526nr%253D3%2526searchTerm%253DLMR51625XDDCR"
 			(at 138.43 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -5792,10 +5792,10 @@
 		(pin "5"
 			(uuid "e29296c5-6adb-4a1c-b81a-63df86e4ea5a")
 		)
-		(pin "2"
+		(pin "4"
 			(uuid "82ec0a8d-be34-49d2-a251-9d10ceca162e")
 		)
-		(pin "4"
+		(pin "2"
 			(uuid "5301ca23-e666-4e51-bd90-712d4dc827ef")
 		)
 		(pin "3"

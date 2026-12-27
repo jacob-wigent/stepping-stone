@@ -4116,6 +4116,12 @@
 		(uuid "01763a6d-7693-48a7-b9f4-9008d2979ea4")
 	)
 	(junction
+		(at 240.03 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "219e1bf7-a070-482c-be5a-0ae1371bc1be")
+	)
+	(junction
 		(at 120.65 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4168,6 +4174,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a77cefcd-53f5-430f-873f-52e62eb128d7")
+	)
+	(junction
+		(at 191.77 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "af419bb5-5798-4701-9c1e-422914036834")
 	)
 	(junction
 		(at 241.3 146.05)
@@ -4263,7 +4275,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 95.25) (xy 245.11 95.25)
+			(xy 223.52 95.25) (xy 240.03 95.25)
 		)
 		(stroke
 			(width 0)
@@ -4310,6 +4322,16 @@
 			(type default)
 		)
 		(uuid "4647771b-643a-4222-87d5-9ad13207f6b8")
+	)
+	(wire
+		(pts
+			(xy 240.03 95.25) (xy 245.11 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e6671a0-65dd-4bf4-8eed-6e4286c1453a")
 	)
 	(wire
 		(pts
@@ -4623,7 +4645,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 100.33) (xy 198.12 100.33)
+			(xy 171.45 100.33) (xy 191.77 100.33)
 		)
 		(stroke
 			(width 0)
@@ -4660,6 +4682,16 @@
 			(type default)
 		)
 		(uuid "d0a55db3-ffe5-41c2-a85c-eca90008c5fa")
+	)
+	(wire
+		(pts
+			(xy 191.77 100.33) (xy 198.12 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d389789d-1c7e-4e3a-9493-a93304889128")
 	)
 	(wire
 		(pts
@@ -6219,7 +6251,7 @@
 				)
 			)
 		)
-		(property "Part Number" "PTS645SH43SMTR92 LFS"
+		(property "Part Number" "PTS645SH50SMTR92 LFS"
 			(at 167.64 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -6230,7 +6262,7 @@
 				)
 			)
 		)
-		(property "Vendor URL" "https://www.digikey.com/en/products/detail/c-k/PTS645SH43SMTR92-LFS/1145472"
+		(property "Vendor URL" "https://www.digikey.com/en/products/detail/littelfuse-c-k/PTS645SH50SMTR92-LFS/1162182?s=N4IgjCBcoGwJxVAYygMwIYBsDOBTANCAPZQDaIALAAxwDMdIAuoQA4AuUIAymwE4CWAOwDmIAL6EwtKohApIGHAWJlKVGDHVNWHSNz5DRE8AFYKAdlnzFeQiUjkATI7hwwADm0h2nHgJHihAC0ltByaFi2Kg6U5hQUJmD4YFSejGIZQA"
 			(at 167.64 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -6915,6 +6947,107 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 240.03 95.25 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6572eeea-89b6-4b26-9b32-c1f24522a03c")
+		(property "Reference" "TP15"
+			(at 237.49 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~{ESTOP_ACTIVE}"
+			(at 237.49 99.8219 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 245.11 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.11 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 240.03 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" ""
+			(at 240.03 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor URL" ""
+			(at 240.03 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4bd88bff-8933-4a15-8035-83fd1e594e70")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/ca68e3e0-6620-4c6d-b672-8e352c5602f5"
+					(reference "TP15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 245.11 109.22 90)
 		(unit 1)
@@ -7262,6 +7395,106 @@
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/ca68e3e0-6620-4c6d-b672-8e352c5602f5"
 					(reference "#PWR0105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 25.4 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7d6a9d75-97db-4dd8-92a6-c6cb0efc250f")
+		(property "Reference" "TP16"
+			(at 22.86 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "HB"
+			(at 22.86 100.8381 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 30.48 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 25.4 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" ""
+			(at 25.4 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor URL" ""
+			(at 25.4 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5a72160d-9f43-435f-9940-73e152ed83b5")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/ca68e3e0-6620-4c6d-b672-8e352c5602f5"
+					(reference "TP16")
 					(unit 1)
 				)
 			)
@@ -9311,6 +9544,106 @@
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/ca68e3e0-6620-4c6d-b672-8e352c5602f5"
 					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 191.77 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d96b8f28-d586-4154-8976-fdcd63b597d9")
+		(property "Reference" "TP14"
+			(at 189.23 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~{ESTOP_RESET}"
+			(at 189.23 95.7581 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 196.85 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 191.77 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" ""
+			(at 191.77 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor URL" ""
+			(at 191.77 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0a0ffd28-43e3-42fa-ada5-f64340ada616")
+		)
+		(instances
+			(project "stepping-stone"
+				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf/ca68e3e0-6620-4c6d-b672-8e352c5602f5"
+					(reference "TP14")
 					(unit 1)
 				)
 			)

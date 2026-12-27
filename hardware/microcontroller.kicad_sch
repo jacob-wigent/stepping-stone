@@ -16811,7 +16811,7 @@
 	)
 	(hierarchical_label "HEARTBEAT"
 		(shape output)
-		(at 139.7 129.54 180)
+		(at 139.7 132.08 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17210,7 +17210,7 @@
 	)
 	(hierarchical_label "~{ESTOP_TRIG}"
 		(shape output)
-		(at 139.7 132.08 180)
+		(at 139.7 129.54 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -17220,7 +17220,7 @@
 		)
 		(uuid "8891a942-294e-4f41-9113-bb0c285216a8")
 		(property "GPIO Type" "OPEN DRAIN"
-			(at 139.7 133.35 0)
+			(at 139.7 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -526,10 +526,10 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.1,
-        "diff_pair_gap": 0.25,
+        "clearance": 0.0,
+        "diff_pair_gap": 0.0,
         "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.2,
+        "diff_pair_width": 0.0,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
@@ -537,11 +537,25 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.1,
+        "track_width": 0.2,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "name": "CAN_120R",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": "CAN"
+      },
+      {
+        "name": "USB_90R",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": "USB"
       }
     ],
     "meta": {
@@ -549,7 +563,16 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "USB_90R",
+        "pattern": ".*USB_D[\\+-]"
+      },
+      {
+        "netclass": "CAN_120R",
+        "pattern": ".*CAN[\\+-]"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -596,7 +619,7 @@
           "show": true
         },
         {
-          "group_by": true,
+          "group_by": false,
           "label": "Value",
           "name": "Value",
           "show": true
@@ -659,7 +682,7 @@
           "group_by": false,
           "label": "Vendor URL",
           "name": "Vendor URL",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -716,7 +739,7 @@
         "uuid": "793a882e-3f7b-468b-a863-41a1f527e1bf"
       }
     ],
-    "used_designators": "#PWR46,#PWR52-53,#PWR58,#PWR120,#PWR287,#PWR293,#PWR387-404,C21-22,C29,C89-95,D16,D32,D37,D42,D47,D58,D78,D80-83,F11,Q12,R160-169,TP10-16,U16",
+    "used_designators": "#PWR46,#PWR52-53,#PWR58,#PWR120,#PWR287,#PWR293,#PWR387-406,C21-22,C29,C89-95,D16,D32,D37,D42,D47,D58,D78,D80-83,F11,Q12,R160-169,TP10-16,U16",
     "variants": []
   },
   "sheets": [
@@ -790,6 +813,43 @@
     "meta": {
       "version": 0
     },
-    "tuning_profiles_impedance_geometric": []
+    "tuning_profiles_impedance_geometric": [
+      {
+        "enable_time_domain_tuning": true,
+        "layer_entries": [
+          {
+            "bottom_reference_layer": "In1.Cu",
+            "delay": 5745700,
+            "diff_pair_gap": 260000,
+            "signal_layer": "F.Cu",
+            "top_reference_layer": "UNDEFINED",
+            "width": 200000
+          }
+        ],
+        "profile_name": "CAN",
+        "target_impedance": 120.0,
+        "type": 1,
+        "via_overrides": [],
+        "via_prop_delay": 0
+      },
+      {
+        "enable_time_domain_tuning": true,
+        "layer_entries": [
+          {
+            "bottom_reference_layer": "In1.Cu",
+            "delay": 5784600,
+            "diff_pair_gap": 150000,
+            "signal_layer": "F.Cu",
+            "top_reference_layer": "UNDEFINED",
+            "width": 330311
+          }
+        ],
+        "profile_name": "USB",
+        "target_impedance": 90.0,
+        "type": 1,
+        "via_overrides": [],
+        "via_prop_delay": 0
+      }
+    ]
   }
 }

@@ -2379,6 +2379,16 @@
 	)
 	(wire
 		(pts
+			(xy 88.9 88.9) (xy 114.3 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "248c6a50-22f8-4bbf-bafd-a972a98c6e10")
+	)
+	(wire
+		(pts
 			(xy 88.9 81.28) (xy 114.3 81.28)
 		)
 		(stroke
@@ -78947,6 +78957,16 @@
 				(justify right)
 			)
 		)
+		(pin "FLASH_STATUS" input
+			(at 88.9 88.9 0)
+			(uuid "02e63b92-e871-4af4-a3e0-f28fd7e81b6c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "stepping-stone"
 				(path "/793a882e-3f7b-468b-a863-41a1f527e1bf"
@@ -80149,6 +80169,16 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "FLASH_STATUS" output
+			(at 114.3 88.9 180)
+			(uuid "15fdf5b2-e063-45fb-bdf0-7269f406f4ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
